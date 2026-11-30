@@ -1,9 +1,8 @@
 *.docx
 .DS_Store
 
-# Full oppløsning rå-bilder fra fotograf holdes lokalt, kun web-optimaliserte versjoner (-web.jpg) i Git
-images/*-kopi.jpeg
-images/ansatte-gruppe.jpeg
-images/ansatt-annelene.jpeg
-images/ansatt-tonje.jpeg
-images/ansatte-moro-harklipp.jpeg
+# Originalbilder (full oppløsning, rett fra kamera/telefon) holdes kun lokalt.
+# Kan inneholde GPS-/EXIF-metadata og er ofte store filer – skal aldri inn i
+# Git eller publiseres. Kun web-optimaliserte versjoner (-web.jpg/.webp,
+# uten metadata) i images/ er del av nettsiden. Se CLAUDE.md.
+/rabilder/
