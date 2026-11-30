@@ -37,6 +37,12 @@
   box-sizing: border-box;
 }
 
+/* Sikrer at hidden-attributtet alltid skjuler elementet, selv om en
+   komponentklasse (f.eks. .btn, .galleri-grid) selv setter display. */
+[hidden] {
+  display: none !important;
+}
+
 body {
   margin: 0;
   font-family: "Source Sans 3", Arial, sans-serif;
@@ -628,10 +634,6 @@ main ul li::before {
   align-items: center;
   justify-content: center;
   padding: 1.5rem;
-}
-
-.galleri-lightbox[hidden] {
-  display: none;
 }
 
 .galleri-lightbox-bakgrunn {
