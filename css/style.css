@@ -583,6 +583,103 @@ main ul li::before {
   padding: 1.5rem 1.5rem 1.5rem 1.25rem;
 }
 
+.galleri-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.galleri-item {
+  margin: 0;
+}
+
+.galleri-miniatyr {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.galleri-miniatyr img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.galleri-miniatyr + .photo-credit {
+  margin-top: 0.4rem;
+}
+
+.no-scroll {
+  overflow: hidden;
+}
+
+.galleri-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.galleri-lightbox[hidden] {
+  display: none;
+}
+
+.galleri-lightbox-bakgrunn {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(44, 34, 30, 0.85);
+}
+
+.galleri-lightbox-dialog {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-width: min(90vw, 800px);
+  max-height: 90vh;
+  overflow: auto;
+  background-color: var(--bg);
+  border-radius: 8px;
+  padding: 2.5rem 1.5rem 1.5rem;
+}
+
+.galleri-lightbox-lukk {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  background: none;
+  border: none;
+  color: var(--text);
+  font-size: 1.75rem;
+  line-height: 1;
+  padding: 0.5rem;
+  cursor: pointer;
+}
+
+.galleri-lightbox-bilde {
+  display: block;
+  max-width: 100%;
+  max-height: 70vh;
+  margin: 0 auto;
+  border-radius: 6px;
+}
+
+.galleri-lightbox-tekst {
+  margin: 0;
+  text-align: center;
+}
+
 .fremhevet-bakgrunn {
   background-color: #e0dcd3;
   width: 100vw;

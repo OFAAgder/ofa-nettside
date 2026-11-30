@@ -24,12 +24,13 @@ Dette er byggeplanen for struktur på OFA-nettsiden. Den er fasiten: endringer i
 7. "Her finner du oss" (ny, 2026-11-23) – Tekstseksjon (type 10), speilet av 5. knapp i snarveiene på toppen. Rekkefølge: H2 → bilde av lokalene (`images/ofa-lokaler-web.jpg`, `.lokaler-foto`, full bredde, uten bildetekst/figcaption) → vanlig avsnitt med tekst om lokalene (tidligere bildetekst, nå en liten ingress foran kartknappen i stedet) → «Vis i kart»-knapp (`.btn-ghost`, samme Google Maps-søkelenke som før, `target="_blank"`, ingen innebygd kart). Siste seksjon på siden.
 
 ### 3. fagene-vare.html
-1. H1 + intro («Vi har lærlinger i disse fagene:») + Snarveier (type 7, 3 knapper: Frisørfaget, Blomsterdekoratørfaget, Salgsfaget) – Sidetopp – underside (type 2)
-2. Frisørfaget – Tekstseksjon (type 10) + plassholderbilde (4:5), i topartsoppsett (`.fagbilde-grid`, ny klasse: tekst venstre, bilde høyre fra 700px, toppjustert, bilde under teksten på mobil), i fag-seksjon-ramme (type 3)
-3. Blomsterdekoratørfaget – samme oppsett (`.fagbilde-grid`) + plassholderbilde, i fag-seksjon-ramme
+1. H1 + intro («Vi har lærlinger i disse fagene:») + Snarveier (type 7, 4 knapper: Frisørfaget, Blomsterdekoratørfaget, Salgsfaget, «Se bilder av lærlingenes hverdag ↓» – sistnevnte skjult med `hidden` til galleriet har minst ett bilde, se punkt 7) – Sidetopp – underside (type 2)
+2. Frisørfaget – Tekstseksjon (type 10) + bilde (4:5, `<figure>`/`.photo-credit`), i topartsoppsett (`.fagbilde-grid`, ny klasse: tekst venstre, bilde høyre fra 700px, toppjustert, bilde under teksten på mobil), i fag-seksjon-ramme (type 3)
+3. Blomsterdekoratørfaget – samme oppsett (`.fagbilde-grid`) + bilde, i fag-seksjon-ramme
 4. "Veien til fag- og svennebrev" – samme Stegmodell (type 11) som for-laerlinger.html, med samme overskrift, tekst og fotnote (duplisert, ikke delt kildekode – se merknad under type 11), i fag-seksjon-ramme
 5. Salgsfaget – fagbrev nr. 2 – samme oppsett (`.fagbilde-grid`) + plassholderbilde, i fag-seksjon-ramme
 6. Avsluttende lenker (til lærling-siden/kontakt) – Tekstseksjon (type 10)
+7. "Lærlingenes hverdag" (ny, 2026-11-30) – Bildegalleri med lightbox (ny seksjonstype, se under), siste seksjon på siden
 
 ### 4. for-laerebedrifter.html
 **Sidenavn endret 2026-11-27:** vises nå som «For bedrifter» i meny, bunntekst, `<title>` og `<h1>` på alle 8 sider (var «For lærebedrifter»). Filnavnet `for-laerebedrifter.html` er bevisst uendret. Alle lenketekster som viser til siden er oppdatert tilsvarende (bl.a. kryss-lenken på for-laerlinger.html).
@@ -82,7 +83,7 @@ Ligger ikke i `main` lenger – se "Aktuelt-siden" og "Lansering" for mekanikken
 5. Aktuelt-siden tas med i denne runden (se eget avsnitt).
 6. Kontrasten på `.photo-credit` rettes nå til minst 4,5:1 – utsettes ikke lenger til fargepaletten er endelig valgt.
 
-## Seksjonstyper (11 stk, hver skal kun finnes i én versjon)
+## Seksjonstyper (12 stk, hver skal kun finnes i én versjon)
 
 ### 1. Sidetopp – forside (`.hero`)
 - Brukes: index.html.
@@ -153,6 +154,16 @@ Ligger ikke i `main` lenger – se "Aktuelt-siden" og "Lansering" for mekanikken
 - To kategorietiketter ("Skole", "Lærebedrift") vises i en egen rad over trinnene på desktop, og spenner visuelt over flere trinn ved hjelp av CSS Grid (`grid-column: span 2` for "Skole"). Trinn 4 ("Mål") har ingen kategorietikett og skiller seg i stedet ut med en lysere bakgrunnsfarge (`#e0dcd3`, samme verdi som ellers på siden – se Gjenstår).
 - **Mobil:** trinnene stables under hverandre, og pilene snur til å peke nedover. Kategorietikett-raden skjules på mobil (`display: none` under 700px), siden den todelte kolonne-spennet ("Skole" over to trinn) ikke har noen naturlig oversettelse til ett enkelt, stablet kolonne – trinnenes egne etiketter/titler ("Vg1", "Vg2", "Læretid") bærer fortsatt den informasjonen alene. Si fra dersom kategorietikettene bør vises på mobil på en annen måte (f.eks. gjentatt per trinn).
 - **Tilgjengelighet:** selve rekkefølgen leses som en ordnet liste (`<ol role="list">`, samme `role="list"`-mønster som resten av `<main>` pga. den kjente Safari/VoiceOver-list-style:none-bugen). Pilene er bygget som rene CSS-trekanter uten noe `content`-tekst, så de finnes ikke i tilgjengelighetstreet i det hele tatt – ikke bare visuelt skjult, men fysisk fraværende for skjermlesere.
+
+### 12. Bildegalleri med lightbox (`.galleri-grid`, ny, 2026-11-30)
+- **Brukes:** kun fagene-vare.html, seksjonen "Lærlingenes hverdag" (siste seksjon på siden), med to underkategorier («Frisør», «Blomsterdekoratør»).
+- **Nettstedets første JavaScript.** All annen funksjonalitet på nettstedet er ren HTML/CSS. Dette er vanilla JS, lokalt, ingen eksterne biblioteker/CDN-er – i tråd med personvernregelen, men et prinsipielt unntak fra "ingen skript"-praksisen siden starten.
+- **Datadrevet, ikke hånd-skrevet HTML:** rutenettet bygges av `js/galleri.js` fra `window.GALLERI_DATA` (definert i `images/galleri/galleri-data.js`, lastet som egen `<script>` før `galleri.js`). Ett objekt per bilde (`id`, `alt`, `bildetekst`, `fotograf`). Se forklaringen i CLAUDE.md for hvordan bilder legges til/fjernes, inkludert kravet om samtykke.
+- **Bildefiler:** hvert bilde trenger to ferdige WebP-filer med samme `id` i `images/galleri/frisor/` eller `images/galleri/blomster/`: `<id>-miniatyr.webp` (kvadratisk 1:1, beskåret pent uten at motivet kuttes, til rutenettet) og `<id>-full.webp` (ubeskåret, maks 1200 px på lengste side, til lightbox-visningen). Begge uten EXIF/GPS-metadata.
+- **Skjules helt når tomt (2026-11-30, etter bruker­ønske):** ingen plassholdertekst på publisert side. Er en kategori tom, skjules dens `<h3>` og rutenett (`hidden`-attributt). Er begge kategorier tomme, skjules hele seksjonen `#laerlingenes-hverdag` og snarveiknappen «Se bilder av lærlingenes hverdag» i toppen av siden. `galleri.js` fjerner `hidden` kun der det faktisk finnes bilder. Siden `GALLERI_DATA` starter tom, er galleriet usynlig til første bilde er lagt inn.
+- **Rutenett:** samme auto-fit/minmax-teknikk som `.card-grid` (`minmax(250px, 1fr)`, maks 3 kolonner på stor skjerm), men kvadratiske miniatyrer (`aspect-ratio: 1/1`, `object-fit: cover`) i stedet for 4:5. 2 kolonner på nettbrett, 1–2 på mobil – uten faste brytningspunkter.
+- **Lightbox (tilgjengelig modal, ingen bibliotek):** hver miniatyr er en `<button>` (naturlig tastaturbetjent). Klikk/Enter/mellomrom åpner en delt dialog (`role="dialog"`, `aria-modal="true"`) med `-full.webp`-bildet og bildetekst/fotograf. Lukkes med Esc, klikk på mørk bakgrunn, eller egen lukkeknapp. `<header>`, `<main>` og `<footer>` settes `inert` mens dialogen er åpen (native fokus-felle, ingen egen trap-kode nødvendig), bakgrunnen låses mot scroll (`.no-scroll`), og fokus flyttes inn i dialogen ved åpning og tilbake til miniatyren som åpnet den ved lukking. Ingen neste/forrige-navigasjon (ikke etterspurt).
+- **Standard fokusmarkering er ikke fjernet** noe sted i galleriet/lightboxen (gjelder knappene for miniatyr og lukk), i tråd med regelen i CLAUDE.md.
 
 ## Footer – sosiale medier (gjennomført, tekstlenker)
 

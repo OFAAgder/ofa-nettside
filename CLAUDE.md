@@ -41,4 +41,15 @@ Nettsiden skal følge WCAG 2.1 nivå AA. Dette gjelder alt arbeid fremover, ikke
 - Lenker som åpnes i ny fane (`target="_blank"`) skal ha en skjult tekst for skjermlesere som sier det, f.eks. `<span class="visually-hidden"> (åpnes i ny fane)</span>` rett før `</a>`.
 - Hvit tekst skal alltid stå på `--accent-dark`, aldri på `--accent` (gir 5,1:1 mot 3,6:1 – `--accent` alene er for lys til hvit tekst). Samme regel som i profilgrunnlaget.
 
+## Bildegalleri (fagene-vare.html, «Lærlingenes hverdag»)
+
+- **Samtykke (spør hver gang):** Før et bilde legges inn i galleriet, skal Claude bekrefte at alle personer på bildet (lærlinger og kunder) har gitt skriftlig samtykke. Spør bruker om dette hver gang et nytt bilde sendes inn – ikke anta at samtykke er avklart fra tidligere bilder.
+- **Slik legger bruker til et bilde:**
+  1. Send/last opp det uprosesserte originalbildet til Claude, og si hvilket fag det gjelder (frisør eller blomsterdekoratør).
+  2. Oppgi en kort alt-tekst (påkrevd – Claude finner aldri på en selv og spør hvis den mangler), og eventuelt en kort bildetekst og/eller fotografnavn.
+  3. Bekreft skriftlig samtykke fra alle som er avbildet (se over).
+  4. Claude beskjærer bildet kvadratisk (uten å kutte motivet), konverterer til WebP, lager en miniatyr og en større versjon (maks 1200 px), fjerner EXIF/GPS-metadata, og legger til én oppføring i `images/galleri/galleri-data.js`.
+- **Slik fjerner bruker et bilde:** si fra til Claude hvilket bilde som skal fjernes (eller slett bildefilene og den tilhørende oppføringen i `images/galleri/galleri-data.js` selv).
+- Er en kategori (frisør/blomsterdekoratør) tom, vises den ikke på siden. Er galleriet helt tomt, vises verken seksjonen eller snarveiknappen «Se bilder av lærlingenes hverdag» – det skjer automatisk ut fra datafilen.
+
 **Status og gjenstående arbeid:** se Gjenstår i BYGGEPLAN.md.

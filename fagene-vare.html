@@ -39,6 +39,7 @@
         <a href="#frisorfaget" class="btn">Frisørfaget</a>
         <a href="#blomsterdekoratorfaget" class="btn">Blomsterdekoratørfaget</a>
         <a href="#salgsfaget" class="btn">Salgsfaget</a>
+        <a href="#laerlingenes-hverdag" class="btn" id="galleri-snarvei" hidden>Se bilder av lærlingenes hverdag<span aria-hidden="true"> ↓</span></a>
       </p>
     </section>
 
@@ -129,7 +130,28 @@
     <section>
       <p><strong>Er disse fagene noe for deg?</strong> Les mer om <a href="for-laerlinger.html">hvordan du blir lærling</a>, eller <a href="kontakt.html">ta kontakt med oss</a> direkte.</p>
     </section>
+
+    <section id="laerlingenes-hverdag" class="fag-section" hidden>
+      <h2>Lærlingenes hverdag</h2>
+
+      <h3 id="galleri-frisor-heading" hidden>Frisør</h3>
+      <div class="galleri-grid" id="galleri-frisor" aria-labelledby="galleri-frisor-heading" hidden></div>
+
+      <h3 id="galleri-blomster-heading" hidden>Blomsterdekoratør</h3>
+      <div class="galleri-grid" id="galleri-blomster" aria-labelledby="galleri-blomster-heading" hidden></div>
+    </section>
   </main>
+
+  <div class="galleri-lightbox" id="galleri-lightbox" hidden>
+    <div class="galleri-lightbox-bakgrunn" data-galleri-lukk></div>
+    <div class="galleri-lightbox-dialog" role="dialog" aria-modal="true" aria-label="Forstørret bilde">
+      <button type="button" class="galleri-lightbox-lukk" data-galleri-lukk aria-label="Lukk bildevisning">
+        <span aria-hidden="true">&times;</span>
+      </button>
+      <img class="galleri-lightbox-bilde" id="galleri-lightbox-bilde" src="" alt="">
+      <p class="galleri-lightbox-tekst photo-credit" id="galleri-lightbox-tekst" hidden></p>
+    </div>
+  </div>
 
   <footer>
     <div class="footer-inner">
@@ -161,6 +183,9 @@
       <p>&copy; Opplæringskontor for FBIE i Agder 2026 &middot; <a href="personvern.html">Personvern</a></p>
     </div>
   </footer>
+
+  <script src="images/galleri/galleri-data.js"></script>
+  <script src="js/galleri.js"></script>
 
 </body>
 </html>
