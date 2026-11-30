@@ -1,5 +1,6 @@
 # OFA-nettside – prosjektregler
 
+- Lageret er offentlig. Aldri commit originalbilder, personlige e-postadresser, private telefonnumre, interne notater eller andre personopplysninger som ikke skal vises på nettsiden. Spør hvis du er i tvil.
 - Svar alltid på norsk bokmål, også i korte kommentarer.
 
 ## Arbeidsregler
