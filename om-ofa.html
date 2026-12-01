@@ -44,6 +44,7 @@
           <a href="#hvem-moter-du" class="btn">Hvem møter du?</a>
           <a href="#hva-gjor-vi" class="btn">Hva gjør vi?</a>
           <a href="#var-historie" class="btn">Vår historie</a>
+          <a href="#fra-hverdagen-var" class="btn galleri-lenke" hidden>Fra hverdagen vår</a>
           <a href="#vi-samarbeider-med" class="btn">Vi samarbeider med</a>
           <a href="#her-finner-du-oss" class="btn">Her finner du oss</a>
         </p>
@@ -96,6 +97,11 @@
         <li><strong>2024</strong> Vi fikk de første lærlingene i salgsfaget, som vi tilbyr som fagbrev nummer to for utlærte frisører og blomsterdekoratører.</li>
         <li><strong>2025</strong> Vi tok imot de første lærlingene i blomsterdekoratørfaget. Samme år endret vi navn til Opplæringskontor for FBIE i Agder. FBIE står for utdanningsprogrammet frisør, blomster, interiør og eksponeringsdesign, som frisør- og blomsterdekoratørfaget har vært en del av siden fagfornyelsen i 2020. Forkortelsen OFA beholdt vi.</li>
       </ul>
+    </section>
+
+    <section id="fra-hverdagen-var" class="fag-section" hidden>
+      <h2>Fra hverdagen vår</h2>
+      <div class="galleri-grid" id="galleri-liste" hidden></div>
     </section>
 
     <section id="styret">
@@ -152,6 +158,20 @@
       <p>&copy; Opplæringskontor for FBIE i Agder 2026 &middot; <a href="personvern.html">Personvern</a></p>
     </div>
   </footer>
+
+  <div class="galleri-lightbox" id="galleri-lightbox" hidden>
+    <div class="galleri-lightbox-bakgrunn" data-galleri-lukk></div>
+    <div class="galleri-lightbox-dialog" role="dialog" aria-modal="true" aria-label="Forstørret bilde">
+      <button type="button" class="galleri-lightbox-lukk" data-galleri-lukk aria-label="Lukk bildevisning">
+        <span aria-hidden="true">&times;</span>
+      </button>
+      <img class="galleri-lightbox-bilde" id="galleri-lightbox-bilde" src="" alt="">
+      <p class="galleri-lightbox-tekst photo-credit" id="galleri-lightbox-tekst" hidden></p>
+    </div>
+  </div>
+
+  <script src="images/galleri/galleri-data.js"></script>
+  <script src="js/galleri.js"></script>
 
 </body>
 </html>

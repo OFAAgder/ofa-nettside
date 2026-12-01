@@ -1,16 +1,25 @@
-// Bildegalleri "Lærlingenes hverdag" på fagene-vare.html.
+// Bildegalleri "Fra hverdagen vår" (om-ofa.html), med lenker fra andre sider.
 // Bygger rutenettet fra window.GALLERI_DATA (se images/galleri/galleri-data.js)
 // og håndterer en enkel, tilgjengelig lightbox-visning. Ingen eksterne biblioteker.
+//
+// Dette scriptet lastes på flere sider:
+// - om-ofa.html: har selve rutenettet (#galleri-liste) og lightboxen.
+// - fagene-vare.html, for-laerlinger.html: har kun lenker til galleriet
+//   (klassen .galleri-lenke), som skal skjules når galleriet er tomt.
 (function () {
   "use strict";
 
   var BASE_PATH = "images/galleri/";
-  var DATA = window.GALLERI_DATA || { frisor: [], blomster: [] };
+  var DATA = window.GALLERI_DATA || [];
+  var harBilder = DATA.length > 0;
 
-  var KATEGORIER = [
-    { nokkel: "frisor", mappe: "frisor", containerId: "galleri-frisor", overskriftId: "galleri-frisor-heading" },
-    { nokkel: "blomster", mappe: "blomster", containerId: "galleri-blomster", overskriftId: "galleri-blomster-heading" }
-  ];
+  // Vis/skjul lenker til galleriet på alle sider (inkl. snarveiknappen på om-ofa.html).
+  document.querySelectorAll(".galleri-lenke").forEach(function (el) {
+    el.hidden = !harBilder;
+  });
+
+  var seksjon = document.getElementById("fra-hverdagen-var");
+  var container = document.getElementById("galleri-liste");
 
   var lightbox = document.getElementById("galleri-lightbox");
   var lightboxBilde = document.getElementById("galleri-lightbox-bilde");
@@ -18,12 +27,12 @@
   var lukkKnapp = lightbox ? lightbox.querySelector(".galleri-lightbox-lukk") : null;
   var sisteFokus = null;
 
-  function apneLightbox(mappe, bilde, triggerKnapp) {
+  function apneLightbox(bilde, triggerKnapp) {
     if (!lightbox) return;
 
     sisteFokus = triggerKnapp;
 
-    lightboxBilde.src = BASE_PATH + mappe + "/" + bilde.id + "-full.webp";
+    lightboxBilde.src = BASE_PATH + bilde.mappe + "/" + bilde.id + "-full.webp";
     lightboxBilde.alt = bilde.alt || "";
 
     var tekstDeler = [];
@@ -93,21 +102,11 @@
     lukkKnapp.addEventListener("click", lukkLightbox);
   }
 
-  var harNoenBilder = false;
-
-  KATEGORIER.forEach(function (kat) {
-    var bilder = DATA[kat.nokkel] || [];
-    if (bilder.length === 0) return;
-
-    var container = document.getElementById(kat.containerId);
-    var overskrift = document.getElementById(kat.overskriftId);
-    if (!container || !overskrift) return;
-
-    harNoenBilder = true;
-    overskrift.hidden = false;
+  if (harBilder && container && seksjon) {
+    seksjon.hidden = false;
     container.hidden = false;
 
-    bilder.forEach(function (bilde) {
+    DATA.forEach(function (bilde) {
       var figur = document.createElement("figure");
       figur.className = "galleri-item";
 
@@ -116,13 +115,13 @@
       knapp.className = "galleri-miniatyr";
 
       var img = document.createElement("img");
-      img.src = BASE_PATH + kat.mappe + "/" + bilde.id + "-miniatyr.webp";
+      img.src = BASE_PATH + bilde.mappe + "/" + bilde.id + "-miniatyr.webp";
       img.alt = bilde.alt || "";
       img.loading = "lazy";
       knapp.appendChild(img);
 
       knapp.addEventListener("click", function () {
-        apneLightbox(kat.mappe, bilde, knapp);
+        apneLightbox(bilde, knapp);
       });
 
       figur.appendChild(knapp);
@@ -136,12 +135,5 @@
 
       container.appendChild(figur);
     });
-  });
-
-  if (harNoenBilder) {
-    var seksjon = document.getElementById("laerlingenes-hverdag");
-    var snarvei = document.getElementById("galleri-snarvei");
-    if (seksjon) seksjon.hidden = false;
-    if (snarvei) snarvei.hidden = false;
   }
 })();
