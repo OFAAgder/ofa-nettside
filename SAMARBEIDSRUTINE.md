@@ -1,26 +1,33 @@
 # Samarbeidsrutine – OFA nettside (to brukere)
 
-## Grunnprinsipp
-Kun én person jobber på koden/innholdet om gangen. Gi hverandre kort beskjed (SMS/Teams/e-post) når dere starter og avslutter en økt.
+Kort sjekkliste for hver økt. Detaljerte regler (for Claude) står i CLAUDE.md.
 
-## Før du starter en økt
-1. Åpne prosjektmappen i Claude Code.
-2. Be Claude Code hente siste versjon fra GitHub ("hent siste endringer" / `git pull`) – gjør dette hver gang, selv om du selv var sist til å jobbe.
+## Før økten
+- Gi beskjed til den andre at du jobber nå.
+- Hent siste versjon ("hent siste endringer").
 
 ## Under økten
-3. Beskriv ønsket endring i vanlig språk til Claude Code (f.eks. "bytt teksten under Om OFA", "legg til bilde på forsiden").
-4. Se gjennom resultatet i nettleseren før du går videre til neste endring.
-5. Gjør helst én side/seksjon ferdig om gangen – lettere å følge med og rette opp.
+- Beskriv ønsket endring i vanlig språk.
+- Ved større endringer legger Claude fram en plan som må godkjennes først.
+- Strukturendringer avklares i BYGGEPLAN.md før koden endres.
+- Sjekk mobilvisningen først, deretter PC.
+- Gjør helst én side eller seksjon ferdig om gangen.
 
-## Når du avslutter en økt
-6. Be Claude Code lagre og sende endringene til GitHub ("committ og push") med en kort beskrivelse av hva som ble gjort.
-7. Gi beskjed til den andre at nye endringer er lagt ut, slik at de henter siste versjon før de starter selv.
+## Bilder
+- Originalbilder og samtykker ligger i OneDrive (Teams) – OFA – General – Delte dokumenter – Nettside – Bilder. Bare Anne Lene og Tonje har tilgang.
+- Kopier bildet inn i `rabilder/` lokalt før du ber Claude legge det inn.
+- Oppgi alt-tekst, hvilket fag det gjelder, og bekreftelse på samtykke.
 
-## Hvis dere må jobbe samtidig
-- Avtal på forhånd hvem som jobber på hvilken side, slik at dere ikke endrer samme fil samtidig.
-- Oppstår det en konflikt i GitHub – ikke prøv å løse den selv. Spør Claude Code om å løse den trygt.
+## Personvern
+- Lageret er offentlig. Aldri originalbilder, personlige e-postadresser, private telefonnumre eller interne notater – se CLAUDE.md.
 
-## Enkel kommunikasjonsregel
-Kort melding ved start og slutt av hver økt, f.eks.:
-- "Starter å jobbe på Kontakt-siden nå."
-- "Ferdig, endringene er lagt ut på GitHub."
+## Avslutning
+- Commit skjer etter hver godkjent endring.
+- Begge kan pushe sine egne endringer, etter å ha sjekket mobil og PC. Nye sider, strukturendringer og alt som gjelder personvern skal i tillegg være godkjent av den andre før push.
+- Gi beskjed til den andre når du er ferdig.
+
+## Ved problemer
+- Oppstår det en konflikt i GitHub: spør Claude, ikke løs den selv.
+
+## Lansering
+- Følg sjekklisten i LANSERING.md.
