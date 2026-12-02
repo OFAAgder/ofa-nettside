@@ -16,3 +16,25 @@ Dette er oppgavene som må gjøres idet nettsiden lanseres for alvor (blir synli
 - [ ] Ved overgang til eget domene: avklar om nettsiden fortsatt driftes av GitHub Pages (eget domene peker dit) eller flyttes til et webhotell. Ved flytting skal avsnittet om logger i personvern.html skrives om med ny driftsleverandør, og avsnittet om overføring til USA vurderes på nytt.
 - [ ] Vurder om gjenstående punkter i BYGGEPLAN.md ("Gjenstår" og "Forslag til rekkefølge") bør fullføres før lansering, eller kan tas etterpå.
 - [ ] Oppdater beskrivelsen av Tonje på om-ofa.html: hun tar i dag (2026-12) utdanning som yrkesfaglærer i FBIE. Når hun er ferdig utlært (juni 2027), må teksten «og tar utdanning som yrkesfaglærer i frisør, blomster, interiør og eksponeringsdesign (FBIE)» rettes til at hun er ferdig utdannet yrkesfaglærer.
+
+## Etter testen: forslag fra designgjennomgangen
+
+Designgjennomgang gjort 2026-12-02 (i Claude Design) på versjonen som ble sendt ut på test. Ingenting av dette skal gjøres før testresultatene foreligger 2026-12-10. Vurder forslagene sammen med testresultatene og velg hvilke som skal gjennomføres. Store endringer (meny, knappereglene) må godkjennes av begge, og regler som endres skal oppdateres i CLAUDE.md/BYGGEPLAN.md først.
+
+**Design, viktigste først:**
+
+- [ ] **Høy – Forsiden mangler bilder og mennesker.** Toppen er bare logoen i stort format, og de tre boksene har én kort setning hver. Forslag: ta inn den planlagte bildestripen (`forside: true`) eller ett stort bilde fra hverdagen, og gi boksene litt mer innhold.
+- [ ] **Høy – Menyen tar mye plass på mobil.** Den går over to linjer og bruker ca. 165 px øverst på hver side før innholdet starter. Forslag: vurder en kompakt meny, f.eks. en «Meny»-knapp.
+- [ ] **Middels – Snarveiknappene blir tunge på mobil.** For bedrifter har fire fylte knapper i fire rader, Om OFA fem knapper i tre rader. Forslag: en lettere stil på mobil (f.eks. en lenkeliste). Krever endring av knappereglen i CLAUDE.md.
+- [ ] **Middels – Boksene har mye luft og ujevn tekstmengde.** I «Dette får dere som medlem» (for-laerebedrifter.html) varierer tekstene fra to til tolv linjer, så noen bokser blir nesten tomme på PC. Forslag: jevnere tekstlengde og litt mindre luft over overskriftene i `.card`.
+- [ ] **Middels – Bildetekstene er små.** `.photo-credit` er 12 px grå kursiv, også for beskrivende bildetekster med navn. Kontrasten holder, men størrelsen gjør dem tunge å lese på mobil. Forslag: ca. 14 px for hele stilen.
+- [ ] **Lav – Stegmodellen står midt mellom fagene** på fagene-vare.html («Veien til fag- og svennebrev» ligger mellom blomsterdekoratør og salgsfaget). Forslag: flytt den etter salgsfaget, eller før fagene.
+- [ ] **Lav – Sentrert tekst i kontaktkortene** på kontakt.html og for-laerlinger.html, mens resten av nettstedet er venstrejustert. Forslag: venstrejuster.
+- [ ] **Lav – Tom høyre halvdel øverst på Om OFA (PC).** Innledningen står i venstre halvdel. Forslag: bruk plassen, f.eks. til snarveiknappene.
+- [ ] **Lav – Knappestil for lenker til andre sider.** «Ta kontakt» på forsiden er en fylt knapp (`.btn`), men reglene sier at fylte knapper er snarveier på samme side. Avklar hvilken stil interne lenker til andre sider skal ha.
+
+**Tekst som ikke henger helt sammen (oppdaget under gjennomgangen):**
+
+- [ ] for-laerebedrifter.html: snarveiknappen og overskriften heter fortsatt «Opplæringsløp for voksne», mens for-laerlinger.html nå sier «Andre veier til fagbrev». Vurder samme ordlyd.
+- [ ] fagene-vare.html: teksten under stegmodellen sier «Har du tatt andre fag på videregående og/eller er voksen?» – samme tema som endringene på For lærling.
+- [ ] personvern.html: e-postadressen i teksten er ikke en lenke, slik den er ellers på nettstedet.
