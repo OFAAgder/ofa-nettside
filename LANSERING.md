@@ -44,3 +44,9 @@ Designgjennomgang gjort 2026-12-02 (i Claude Design) på versjonen som ble sendt
 Tips til endringer som dukker opp mens testen pågår. Nye punkter legges nederst, med dato. Lageret er offentlig: ikke skriv navn, personopplysninger eller interne vurderinger her – slike notater legges i OneDrive-mappen.
 
 <!-- Nye innspill under denne linjen, f.eks.: - [ ] 2026-12-03: Kort beskrivelse av endringen. -->
+
+- [ ] 2026-12-02: Vurder de tre forsideforslagene fra Claude Design (lerretet fra designgjennomgangen) sammen med testresultatene, og velg ett av dem eller en blanding.
+  - **Forslag A – «To innganger»:** overskrift og bilde øverst, deretter to store bokser, «For lærling og foresatte» og «For bedrifter», med tre fordeler hver. Så følger fagene med bilder, kortversjon av stegmodellen og «Lurer du på noe?» med kontaktpersonene. Krever ny seksjonstype og ny mobilmeny («Meny»-knapp).
+  - **Forslag B – «Trygghet og fortelling»:** stor overskrift og bildestripe med de tre fagene øverst. Deretter «Hva gjør et opplæringskontor?» i tre spalter (lærlingen, foresatte, bedriften), fagene som liste og «Hvem møter du?». Krever ny seksjonstype og ny mobilmeny. Teksten til foresatte er ny og må sjekkes, blant annet hva som kan sies til foresatte når lærlingen er over 18 år.
+  - **Forslag C – samme struktur:** meny, sider og tone som i dag. Logo og innledning står ved siden av et bilde fra hverdagen. Boksene får lys bakgrunn, mer tekst og rekkefølgen For lærling, For bedrifter, Fagene våre. Nederst står «Lurer du på noe?» med telefonnummer og «Ta kontakt». Krever ingen nye seksjonstyper. Vist i tre fargevarianter: mørk (dagens palett snudd), salvie og sand, og plomme og rosé. En ny palett må godkjennes av begge.
+  - Felles for alle: bildetekster ca. 14 px, og bare bilder som allerede ligger på nettsiden.
