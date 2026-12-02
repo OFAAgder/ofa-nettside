@@ -54,3 +54,4 @@ Tips til endringer som dukker opp mens testen pågår. Nye punkter legges neders
 - [ ] 2026-12-02: Rett ingressen under logoen på forsiden (index.html). Salgsfaget skal ut: OFA er et kontor for frisører og blomsterdekoratører, ikke for salg generelt. Salgsfaget som fagbrev nr. 2 kommer godt nok fram på de andre sidene.
   - Ny tekst: «Vi følger opp lærlinger og lærebedrifter innen blomsterdekoratør og frisørfaget i hele Agder - fra læreplass til fag-/svennebrev.»
   - Samme tekst skal også rettes i bunnteksten (`.footer-tagline`) på alle sider, inkludert 404.html.
+- [ ] 2026-12-02: Vurder mørk bakgrunn på forsiden (index.html) og kontaktsiden (kontakt.html), og lys bakgrunn på de andre sidene. Toppteksten (header) og bunnteksten (footer) får mørk kontrast på alle sider, slik at sidene henger sammen. Designforslag for Om OFA med lys side og mørk topp- og bunntekst ligger i lerretet fra designgjennomgangen. Må godkjennes av begge (gjelder alle sider).
