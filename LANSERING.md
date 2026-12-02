@@ -38,3 +38,9 @@ Designgjennomgang gjort 2026-12-02 (i Claude Design) på versjonen som ble sendt
 - [ ] for-laerebedrifter.html: snarveiknappen og overskriften heter fortsatt «Opplæringsløp for voksne», mens for-laerlinger.html nå sier «Andre veier til fagbrev». Vurder samme ordlyd.
 - [ ] fagene-vare.html: teksten under stegmodellen sier «Har du tatt andre fag på videregående og/eller er voksen?» – samme tema som endringene på For lærling.
 - [ ] personvern.html: e-postadressen i teksten er ikke en lenke, slik den er ellers på nettstedet.
+
+### Innspill underveis
+
+Tips til endringer som dukker opp mens testen pågår. Nye punkter legges nederst, med dato. Lageret er offentlig: ikke skriv navn, personopplysninger eller interne vurderinger her – slike notater legges i OneDrive-mappen.
+
+<!-- Nye innspill under denne linjen, f.eks.: - [ ] 2026-12-03: Kort beskrivelse av endringen. -->
