@@ -5,8 +5,10 @@ Dette er byggeplanen for struktur på OFA-nettsiden. Den er fasiten: endringer i
 ## Sider (fasit for struktur)
 
 ### 1. index.html
-1. Hero – Sidetopp – forside (type 1)
-2. "Våre tjenester" – Lenkekort (type 5) + CTA-knapp
+Ny oppbygging besluttet 2026-12-10 (se LANSERING.md, «Innspill underveis»):
+1. Hero – Sidetopp – forside (type 1), med dempet bakgrunnsbilde i full skjermbredde. Bildeteksten «Frisyre: Hanna Sævold - Foto: OFA» (`.photo-credit`) står rett under bildeområdet, på vanlig bakgrunn.
+2. "Våre tjenester" – Lenkekort (type 5) i rekkefølgen For lærling, For bedrifter, Fagene våre, med 2–3 setninger hver.
+3. "Lurer du på noe?" – Kontaktboks (type 9) med telefonnummer og tekstlenken «Ta kontakt →» til kontakt.html. Erstatter den tidligere CTA-knappen «Ta kontakt» (`.hero-cta`). Når FAQ-ene på For bedrifter og For lærling finnes, får boksen lenker til dem også.
 
 ### 2. om-ofa.html
 1. Sidetopp – underside (type 2), bygget som en egen grid-komponent (`.om-topp-grid`) for innledning og knapper:
@@ -88,6 +90,7 @@ Ligger ikke i `main` lenger – se "Aktuelt-siden" og "Lansering" for mekanikken
 ### 1. Sidetopp – forside (`.hero`)
 - Brukes: index.html.
 - Endring: ingen. Blir stående som egen variant kun for forsiden.
+- **Bakgrunnsbilde (2026-12-10):** `.hero` har et dempet bakgrunnsbilde (`images/forside-topp.webp`) i full skjermbredde, lagt inn med CSS (`.hero::before`). Bildet er gjort uskarpt og blandet 60 % med `--bg`, og glir over i `--bg` nederst. Teksten over bildet har kontrast på minst 5,2:1. Bildet er dekorativt for skjermlesere (CSS-bakgrunn, ingen alt-tekst); kreditering skjer i en synlig bildetekst rett under bildeområdet. Originalen og skriptene som lager bildet ligger lokalt i `rabilder/forside-bakgrunn/`, ikke i Git.
 
 ### 2. Sidetopp – underside (`.sidetopp`, gjennomført)
 - Brukes nå på den første `<section>` på alle 7 undersider: om-ofa, fagene-vare, for-laerebedrifter, for-laerlinger, aktuelt, kontakt, personvern. `.snarveier` ligger fortsatt inni denne seksjonen der den finnes (de to lærer-sidene) – egen, valgfri komponent, ikke en egen toppvariant.
@@ -136,7 +139,7 @@ Ligger ikke i `main` lenger – se "Aktuelt-siden" og "Lansering" for mekanikken
 - Endring: ingen strukturell endring her. Skriftvekt-spørsmålet i `.tidslinje-steg` ligger under "Gjenstår".
 
 ### 9. Kontaktboks (`.kontaktboks`, gjennomført)
-- Brukes: for-laerebedrifter, for-laerlinger, kontakt.html. kontakt.html sin "Ta gjerne direkte kontakt"-seksjon er bygget om til `.kontaktboks` (telefon + e-post-knapp i ramme), med advarselsteksten om sensitive opplysninger stående som eget avsnitt rett utenfor boksen.
+- Brukes: index.html ("Lurer du på noe?", fra 2026-12-10), for-laerebedrifter, for-laerlinger, kontakt.html. kontakt.html sin "Ta gjerne direkte kontakt"-seksjon er bygget om til `.kontaktboks` (telefon + e-post-knapp i ramme), med advarselsteksten om sensitive opplysninger stående som eget avsnitt rett utenfor boksen.
 - Alle tre instansene bruker nå telefonnummeret som en klikkbar `tel:+4793490216`-lenke (internasjonalt format), ikke bare ren tekst.
 
 ### 10. Tekstseksjon (h2 + avsnitt/liste)
