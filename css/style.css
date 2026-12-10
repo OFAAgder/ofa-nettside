@@ -200,11 +200,6 @@ body:has(.hero-bilde) {
   margin: 0 auto 3.5rem;
 }
 
-.hero-cta {
-  text-align: center;
-  margin-top: 2.5rem;
-}
-
 .hero-bilde p {
   font-size: 1.1rem;
   max-width: 600px;
@@ -401,8 +396,7 @@ main figure {
 .tidslinje p,
 .stegmodell-steg p,
 .stegmodell-kategori,
-.photo-credit,
-.hero-cta {
+.photo-credit {
   max-width: none;
 }
 
