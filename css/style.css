@@ -599,6 +599,27 @@ main ul li::before {
   margin: 0;
 }
 
+/* Fylt variant, kun forsiden («Lurer du på noe?»): skal skille seg fra
+   lenkekortene over. Lenker i --text fordi --accent-dark er for lys på grått. */
+.kontaktboks--fylt {
+  border-left: none;
+  background-color: #e0dcd3;
+  text-align: center;
+  justify-items: center;
+  padding: 2rem 1.5rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.kontaktboks--fylt a {
+  color: var(--text);
+}
+
+section:has(> .kontaktboks--fylt) > h2 {
+  text-align: center;
+}
+
 .card-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));

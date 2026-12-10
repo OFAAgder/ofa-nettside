@@ -8,7 +8,7 @@ Dette er byggeplanen for struktur på OFA-nettsiden. Den er fasiten: endringer i
 Ny oppbygging besluttet 2026-12-10 (se LANSERING.md, «Innspill underveis»):
 1. Hero – Sidetopp – forside (type 1), med dempet bakgrunnsbilde i full skjermbredde. Bildeteksten «Frisyre: Hanna Sævold - Foto: OFA» (`.photo-credit`) står rett under bildeområdet, på vanlig bakgrunn.
 2. "Våre tjenester" – Lenkekort (type 5) i rekkefølgen For lærling, For bedrifter, Fagene våre, med 2–3 setninger hver.
-3. "Lurer du på noe?" – Kontaktboks (type 9) med telefonnummer og tekstlenken «Ta kontakt →» til kontakt.html. Erstatter den tidligere CTA-knappen «Ta kontakt» (`.hero-cta`). Når FAQ-ene på For bedrifter og For lærling finnes, får boksen lenker til dem også.
+3. "Lurer du på noe?" – Kontaktboks (type 9), fylt variant (`.kontaktboks--fylt`, se type 9), med telefonnummer og tekstlenken «Ta kontakt →» til kontakt.html. Erstatter den tidligere CTA-knappen «Ta kontakt» (`.hero-cta`). Når FAQ-ene på For bedrifter og For lærling finnes, får boksen lenker til dem også.
 
 ### 2. om-ofa.html
 1. Sidetopp – underside (type 2), bygget som en egen grid-komponent (`.om-topp-grid`) for innledning og knapper:
@@ -140,6 +140,7 @@ Ligger ikke i `main` lenger – se "Aktuelt-siden" og "Lansering" for mekanikken
 
 ### 9. Kontaktboks (`.kontaktboks`, gjennomført)
 - Brukes: index.html ("Lurer du på noe?", fra 2026-12-10), for-laerebedrifter, for-laerlinger, kontakt.html. kontakt.html sin "Ta gjerne direkte kontakt"-seksjon er bygget om til `.kontaktboks` (telefon + e-post-knapp i ramme), med advarselsteksten om sensitive opplysninger stående som eget avsnitt rett utenfor boksen.
+- **Fylt variant `.kontaktboks--fylt` (besluttet 2026-12-10, kun forsiden):** grå bakgrunn (#e0dcd3, samme som `.fremhevet-bakgrunn`), ingen terrakottastrek, sentrert tekst og sentrert overskrift over boksen. Maks bredde 600 px, midtstilt på PC; full innholdsbredde på mobil. Lenker i mørk tekstfarge (`--text`, 11,3:1) med understreking, fordi `--accent-dark` gir for lav kontrast på grått (3,7:1). Grunn: boksen skulle skille seg fra de tre lenkekortene over. Alternativet med terrakottabånd ble valgt bort fordi fargen krasjet med bakgrunnsbildet i toppdelen.
 - Alle tre instansene bruker nå telefonnummeret som en klikkbar `tel:+4793490216`-lenke (internasjonalt format), ikke bare ren tekst.
 
 ### 10. Tekstseksjon (h2 + avsnitt/liste)
