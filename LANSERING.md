@@ -73,6 +73,8 @@ Tips til endringer som dukker opp mens testen pågår. Nye punkter legges neders
   - Vurdert og valgt bort: grått bånd i full bredde (lignet fortsatt på kortene) og terrakottabånd med hvit tekst (fargen krasjet med bakgrunnsbildet i toppdelen).
   - Ny variant av Kontaktboks, ført inn i BYGGEPLAN.md (type 9). Gjelder kun forsiden.
 - [ ] 2026-12-10: Vurder «Vanlige spørsmål» (FAQ) for bedrifter og for lærlinger.
+  - **Oppsettet er bygget 2026-12-10, godkjent av begge** (seksjonstype 13 «Spørsmål og svar» i BYGGEPLAN.md): «Lurer du på noe?» på for-laerlinger.html og «Lurer dere på noe?» på for-laerebedrifter.html, rett før «Kontakt oss», med undertittelen «Vanlige spørsmål og svar», snarveiknappen «Vanlige spørsmål» og avslutningen «Fant du ikke svaret? Ta kontakt med oss» (hopper til «Kontakt oss» på samme side). Én plassholder per side. **Seksjonene og knappene er skjult (`hidden`) til det ekte innholdet er lagt inn.**
+  - **Gjenstår:** Anne Lene og Tonje sender spørsmål og svar. Deretter legges de inn, `hidden` fjernes, og «Lurer du på noe?» på forsiden får lenker hit.
   - Anbefalt plassering: én FAQ på hver av sidene for-laerebedrifter.html og for-laerlinger.html, nederst rett før «Kontakt oss», med en snarveiknapp «Vanlige spørsmål» øverst. Ikke på kontakt.html – målgruppene lurer på ulike ting, og svarene bør stå der spørsmålene oppstår. Spørsmål som gjelder begge, står på begge sider (samme mønster som stegmodellen).
   - «Lurer du på noe?» på forsiden får lenker til begge FAQ-ene når de finnes. kontakt.html kan få én linje som viser vei til dem.
   - Krever ny seksjonstype («Vanlige spørsmål», `<details>`/`<summary>` uten JavaScript), som må inn i BYGGEPLAN.md og godkjennes av begge.

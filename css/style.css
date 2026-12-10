@@ -512,6 +512,69 @@ main figure {
   margin: 0;
 }
 
+/* Spørsmål og svar (seksjonstype 13, se BYGGEPLAN.md). Ren HTML med
+   <details>/<summary>, ingen JavaScript og ingen animasjon. */
+.sporsmal-undertittel {
+  margin: -0.5rem 0 1.25rem;
+  color: var(--muted-text);
+}
+
+.sporsmal-liste {
+  max-width: 70ch;
+  border-bottom: 1px solid #e0dcd3;
+}
+
+.sporsmal {
+  border-top: 1px solid #e0dcd3;
+}
+
+.sporsmal summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 44px;
+  padding: 0.75rem 0;
+  font-weight: bold;
+  cursor: pointer;
+  list-style: none;
+}
+
+.sporsmal summary::-webkit-details-marker {
+  display: none;
+}
+
+/* «+» som blir «−» når svaret er åpent. Skjult for skjermlesere med alt-tekst "". */
+.sporsmal summary::after {
+  content: "+";
+  content: "+" / "";
+  flex-shrink: 0;
+  color: var(--accent-dark);
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.sporsmal[open] summary::after {
+  content: "−";
+  content: "−" / "";
+}
+
+.sporsmal-svar {
+  padding: 0 0 1rem;
+}
+
+.sporsmal-svar > :first-child {
+  margin-top: 0;
+}
+
+.sporsmal-svar > :last-child {
+  margin-bottom: 0;
+}
+
+.sporsmal-slutt {
+  margin-top: 1.25rem;
+}
+
 .snarveier,
 .card p,
 .kontaktboks p,

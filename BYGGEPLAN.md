@@ -41,15 +41,17 @@ Ny oppbygging besluttet 2026-12-10 (se LANSERING.md, «Innspill underveis»):
 3. "Dette får dere som medlem" – Tekstkort (type 4, 6 bokser: Trygghet, Kvalitet i opplæringen, Faglig støtte og vurdering, Modulprøver med ekstern sensor – frisørfaget, Kurs for faglige ledere og instruktører, Teoridager og kurs for lærlingene), fremhevet med grå bakgrunn (`.fremhevet-bakgrunn`/`.fremhevet-innhold`), i fag-seksjon-ramme
 4. "Lærlingtilskudd og andel til bedrift" – Tekstseksjon (type 10) – **ikke** i fag-seksjon-ramme (ingen `.fag-section`-klasse på denne seksjonen)
 5. "Opplæringsløp for voksne" – Tekstseksjon (type 10, liste med tre punkter), i fag-seksjon-ramme
-6. "Kontakt oss" – Kontaktboks (type 9), egen avsluttende seksjon uten fag-seksjon-ramme. Det finnes ingen kryss-lenke til for-laerlinger.html på denne siden (motsatt vei – for-laerlinger.html har en kryss-lenke hit, se punkt 6 der).
+6. "Lurer dere på noe?" – Spørsmål og svar (type 13), `id="vanlige-sporsmal"`, med undertittelen «Vanlige spørsmål og svar». Snarveiknappen «Vanlige spørsmål» ligger sist i knapperaden øverst. **Skjult (`hidden`) på både seksjonen og knappen til det ekte innholdet er lagt inn** (besluttet 2026-12-10).
+7. "Kontakt oss" (`id="kontakt-oss"`) – Kontaktboks (type 9), egen avsluttende seksjon uten fag-seksjon-ramme. Det finnes ingen kryss-lenke til for-laerlinger.html på denne siden (motsatt vei – for-laerlinger.html har en kryss-lenke hit, se punkt 6 der).
 
 ### 5. for-laerlinger.html
 1. H1 + intro – Sidetopp – underside (type 2) + Snarveier (type 7, rekkefølge: Jeg vil bli lærling, Jeg er voksen eller har fagbrev fra før, Dette får du som lærling hos oss – oppdatert 2026-11-23 for å følge ny seksjonsrekkefølge)
 2. "Bli lærling" – "Veien til fag- og svennebrev" (Stegmodell, type 11: 2+2-modellen) + 1+3-fotnote + Tekstseksjon ("Søk læreplass"), i fag-seksjon-ramme
 3. "Andre veier til fag- og svennebrev" – Tekstseksjon (type 10), i fag-seksjon-ramme. **Flyttet opp, over "Dette får du som lærling hos oss" (2026-11-23)**, etter ønske fra bruker.
 4. "Dette får du som lærling hos oss" – Tekstseksjon (intro) + Tekstkort (type 4, fordeler), fremhevet med grå bakgrunn (`.fremhevet-bakgrunn`/`.fremhevet-innhold`), i fag-seksjon-ramme
-5. "Kontakt oss" – Tekstkort (type 4, kontaktpersoner) + Kontaktboks (type 9)
-6. Avsluttende kryss-lenke (til for-laerebedrifter.html) – Tekstseksjon (type 10). **Fra 2026-12-01:** en ren tekstlenke «Se hvordan lærlinghverdagen ser ut» til `om-ofa.html#fra-hverdagen-var` ligger i samme seksjon, rett over kryss-lenken til for-laerebedrifter.html. Skjult (`hidden`, klassen `galleri-lenke`) til galleriet har minst ett bilde.
+5. "Lurer du på noe?" – Spørsmål og svar (type 13), `id="vanlige-sporsmal"`, med undertittelen «Vanlige spørsmål og svar». Snarveiknappen «Vanlige spørsmål» ligger sist i knapperaden øverst. **Skjult (`hidden`) på både seksjonen og knappen til det ekte innholdet er lagt inn** (besluttet 2026-12-10).
+6. "Kontakt oss" (`id="kontakt-oss"`) – Tekstkort (type 4, kontaktpersoner) + Kontaktboks (type 9)
+7. Avsluttende kryss-lenke (til for-laerebedrifter.html) – Tekstseksjon (type 10). **Fra 2026-12-01:** en ren tekstlenke «Se hvordan lærlinghverdagen ser ut» til `om-ofa.html#fra-hverdagen-var` ligger i samme seksjon, rett over kryss-lenken til for-laerebedrifter.html. Skjult (`hidden`, klassen `galleri-lenke`) til galleriet har minst ett bilde.
 
 ### 6. aktuelt.html (flyttet til egen branch, ikke i main)
 Ligger ikke i `main` lenger – se "Aktuelt-siden" og "Lansering" for mekanikken. Strukturen i seg selv er uendret og ligger slik på branchen `aktuelt`:
@@ -85,7 +87,7 @@ Ligger ikke i `main` lenger – se "Aktuelt-siden" og "Lansering" for mekanikken
 5. Aktuelt-siden tas med i denne runden (se eget avsnitt).
 6. Kontrasten på `.photo-credit` rettes nå til minst 4,5:1 – utsettes ikke lenger til fargepaletten er endelig valgt.
 
-## Seksjonstyper (12 stk, hver skal kun finnes i én versjon)
+## Seksjonstyper (13 stk, hver skal kun finnes i én versjon)
 
 ### 1. Sidetopp – forside (`.hero`)
 - Brukes: index.html.
@@ -170,6 +172,15 @@ Ligger ikke i `main` lenger – se "Aktuelt-siden" og "Lansering" for mekanikken
 - **Lightbox (tilgjengelig modal, ingen bibliotek, kun på om-ofa.html):** hver miniatyr er en `<button>` (naturlig tastaturbetjent). Klikk/Enter/mellomrom åpner en delt dialog (`role="dialog"`, `aria-modal="true"`) med `-full.webp`-bildet og bildetekst/fotograf. Lukkes med Esc, klikk på mørk bakgrunn, eller egen lukkeknapp. `<header>`, `<main>` og `<footer>` settes `inert` mens dialogen er åpen (native fokus-felle, ingen egen trap-kode nødvendig), bakgrunnen låses mot scroll (`.no-scroll`), og fokus flyttes inn i dialogen ved åpning og tilbake til miniatyren som åpnet den ved lukking. Ingen neste/forrige-navigasjon (ikke etterspurt).
 - **Standard fokusmarkering er ikke fjernet** noe sted i galleriet/lightboxen (gjelder knappene for miniatyr og lukk), i tråd med regelen i CLAUDE.md.
 - **Forslag til rekkefølge (fremtidig, ikke bygget):** en smal bildestripe på forsiden (index.html), 3–4 kvadratiske miniatyrer + lenke til galleriet. Hvilke bilder som vises styres manuelt med `forside: true`-feltet i datafilen, valgt av bruker – ikke automatisk (f.eks. nyeste N).
+
+### 13. Spørsmål og svar (`.sporsmal-seksjon`, ny 2026-12-10, godkjent av begge)
+- **Brukes:** for-laerlinger.html («Lurer du på noe?») og for-laerebedrifter.html («Lurer dere på noe?»), nederst rett før «Kontakt oss». Ikke på kontakt.html. Spørsmål som gjelder begge målgruppene, står på begge sider.
+- **Oppbygging:** `<h2>` + undertittel `<p class="sporsmal-undertittel">Vanlige spørsmål og svar</p>` (samme ord som snarveiknappen «Vanlige spørsmål») + `<div class="sporsmal-liste">` med én `<details class="sporsmal">` per spørsmål: spørsmålet i `<summary>`, svaret i `<div class="sporsmal-svar">` (kan ha avsnitt, lister og lenker). Seksjonen avsluttes med `<p class="sporsmal-slutt">Fant du ikke svaret? <a href="#kontakt-oss">Ta kontakt med oss</a></p>`, som hopper til «Kontakt oss» på samme side.
+- **Ingen JavaScript.** Alle spørsmål er lukket når siden åpnes (ingen `open`-attributt). Ingen animasjon.
+- **Utseende:** spørsmålene står under hverandre, skilt med tynne grå streker (#e0dcd3). Spørsmålsteksten er fet, med et «+» i `--accent-dark` til høyre som blir «−» når svaret er åpent. Hver spørsmålslinje er minst 44 px høy. Svarteksten har maks bredde ca. 70 tegn.
+- **Tilgjengelighet:** spørsmålene er ikke overskrifter (en overskrift inni `<summary>` kan gjøre at skjermlesere ikke oppfatter den som en knapp). «+»/«−» er skjult for skjermlesere. Standard fokusmarkering beholdes. Enter og mellomrom åpner og lukker.
+- **Skjult til ekte innhold finnes:** så lenge seksjonen bare har plassholdere (`[Plassholder: ...]`), har både seksjonen og snarveiknappen `hidden` i HTML-en. `hidden` fjernes når det ekte innholdet legges inn. Ikke finn på spørsmål eller svar – innholdet kommer fra Anne Lene og Tonje, og ubekreftet innhold merkes `<!-- SJEKK -->`.
+- **Senere:** når seksjonene vises, får «Lurer du på noe?» på forsiden lenker hit (se index.html, punkt 3).
 
 ## Footer – sosiale medier (gjennomført, tekstlenker)
 
