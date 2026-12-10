@@ -9,6 +9,7 @@
   <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16.png">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/meny.js"></script>
 </head>
 <body>
 
@@ -17,7 +18,8 @@
   <header>
     <div class="header-inner">
       <a href="index.html" class="logo"><img src="images/OFA-logo-sort-1200px-kopi.png" alt="Opplæringskontor for FBIE i Agder (OFA)" class="logo-img"></a>
-      <nav>
+      <button type="button" class="meny-knapp" aria-expanded="false" aria-controls="hovedmeny"><span class="meny-ikon" aria-hidden="true"></span><span class="meny-tekst">Meny</span></button>
+      <nav id="hovedmeny">
         <ul>
           <li><a href="index.html">Forside</a></li>
           <li><a href="om-ofa.html">Om OFA</a></li>

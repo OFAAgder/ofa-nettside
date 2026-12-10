@@ -147,6 +147,128 @@ nav a.active {
   border-radius: 50%;
 }
 
+/* Hamburgermeny på mobil (se BYGGEPLAN.md «Toppmeny»). Knappen vises bare
+   når js/meny.js har satt klassen "js" på <html>; uten skript er menyen som før.
+   Ingen animasjon, og toppen følger ikke med når man blar. */
+.meny-knapp {
+  display: none;
+}
+
+@media (max-width: 819px) {
+  .js .meny-knapp {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    min-height: 44px;
+    padding: 0.5rem 0.25rem 0.5rem 0.75rem;
+    background: none;
+    border: none;
+    color: var(--text);
+    font: inherit;
+    font-size: 0.95rem;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+  /* Bare på enheter med mus: på telefon blir hover-fargen hengende etter et trykk. */
+  @media (hover: hover) {
+    .js .meny-knapp:hover {
+      color: var(--accent-dark);
+    }
+  }
+
+  .meny-ikon,
+  .meny-ikon::before,
+  .meny-ikon::after {
+    display: block;
+    width: 20px;
+    height: 2px;
+    background-color: currentColor;
+  }
+
+  .meny-ikon {
+    position: relative;
+  }
+
+  .meny-ikon::before,
+  .meny-ikon::after {
+    content: "";
+    position: absolute;
+    left: 0;
+  }
+
+  .meny-ikon::before {
+    top: -6px;
+  }
+
+  .meny-ikon::after {
+    top: 6px;
+  }
+
+  /* Åpen meny: strekene blir et kryss. */
+  .meny-knapp[aria-expanded="true"] .meny-ikon {
+    background-color: transparent;
+  }
+
+  .meny-knapp[aria-expanded="true"] .meny-ikon::before {
+    top: 0;
+    transform: rotate(45deg);
+  }
+
+  .meny-knapp[aria-expanded="true"] .meny-ikon::after {
+    top: 0;
+    transform: rotate(-45deg);
+  }
+
+  .js header nav {
+    display: none;
+    flex-basis: 100%;
+  }
+
+  .js header.meny-apen nav {
+    display: block;
+  }
+
+  .js header nav ul {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .js header nav a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0.5rem 0.75rem;
+    border-left: 3px solid transparent;
+    font-size: 1rem;
+  }
+
+  .js header nav a.active {
+    border-left-color: var(--accent);
+  }
+
+  /* Fagbrev.io er et eksternt verktøy: skilles fra sidene med en tynn strek. */
+  .js header nav li:last-child {
+    border-top: 1px solid #e0dcd3;
+    margin-top: 0.5rem;
+    padding-top: 0.5rem;
+  }
+}
+
+/* Windows høykontrastmodus: sørg for at strekene i ikonet synes. */
+@media (max-width: 819px) and (forced-colors: active) {
+  .meny-ikon,
+  .meny-ikon::before,
+  .meny-ikon::after {
+    forced-color-adjust: none;
+    background-color: ButtonText;
+  }
+
+  .meny-knapp[aria-expanded="true"] .meny-ikon {
+    background-color: transparent;
+  }
+}
+
 main {
   max-width: var(--max-width);
   margin: 0 auto;

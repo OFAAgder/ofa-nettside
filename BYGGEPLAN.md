@@ -182,6 +182,19 @@ Ligger ikke i `main` lenger – se "Aktuelt-siden" og "Lansering" for mekanikken
 - Footerens kontaktspalte ("Kontakt") har fra før en linje med org.nr. (983 572 073) på alle 8 sider, rett under e-postadressen. Bekreftet av bruker, ingen SJEKK-merking.
 - **Telefonnummeret i Kontakt-spalten (gjennomført, 2026-11-27):** er nå en klikkbar `tel:+4793490216`-lenke på alle 8 sider, samme format som i `.kontaktboks` og personkortene (se "Kontaktboks", type 9). Tidligere ren tekst.
 
+## Toppmeny – hamburgermeny på mobil (besluttet 2026-12-10, gjelder alle sider)
+
+- **Hvorfor:** menyen gikk over to linjer på mobil og tok ca. 165 px før innholdet startet (se LANSERING.md).
+- **Under 820 px skjermbredde:** logoen til venstre og knappen `.meny-knapp` til høyre, på én linje. Knappen har ikon (tre streker, laget i CSS) og teksten «Meny». Trykk åpner menyen som en liste rett under toppen; innholdet skyves ned, ingenting legger seg oppå. Når menyen er åpen, blir ikonet et kryss og teksten «Lukk». Grensen er satt slik at hele menyen får plass på én linje på PC også når Aktuelt-lenken kommer tilbake ved lansering.
+- **Fra 820 px og oppover:** menyen er som før, på én linje.
+- **Menypunktene på mobil:** under hverandre, minst 44 px høye. Aktiv side: fet skrift, `--accent-dark` og en terrakottastrek til venstre (mer enn bare farge). Fagbrev.io står sist, skilt fra resten med en tynn strek over fordi det er et eksternt verktøy, og har «(åpnes i ny fane)» for skjermlesere som før.
+- **Tilgjengelighet:** vanlig `<button>` med `aria-expanded` og `aria-controls`. Navnet skjermleseren leser opp er den synlige teksten («Meny»/«Lukk»), ingen `aria-label` med annen tekst (WCAG 2.5.3). Esc lukker menyen og flytter fokus tilbake til knappen. Standard fokusmarkering beholdes.
+- **Toppen følger ikke med når man blar** (ikke `position: sticky/fixed`).
+- **Ingen animasjon:** menyen vises og skjules med en gang. Da er det heller ingen bevegelse å slå av for dem som har valgt «Reduser bevegelse» (`prefers-reduced-motion`). Legges det til animasjon senere, skal den slås av der.
+- **Skript:** `js/meny.js` (lokalt, ingen eksterne skript). Lastes i `<head>` på alle sider, slik at klassen `js` settes på `<html>` før siden tegnes – det hindrer at hele menyen blinker fram før den lukkes. Uten skript vises menyen fullt ut som før, og knappen er skjult.
+- **Test før push:** mobil (375 og 320 px), nettbrett (768 px), PC (1280 px), 200 % zoom på PC (gir hamburgermeny, som er riktig), tastatur (Tab/Enter/Esc), uten skript, alle 8 sider med riktig aktiv side. Deretter på ekte telefoner (minst én iPhone og én Android) før begge godkjenner.
+- **Ved lansering av Aktuelt:** `aktuelt`-branchen har den gamle toppteksten. aktuelt.html må få knappen og skriptlinjen, og Aktuelt-lenken legges inn i menyen på alle sider (se «Aktuelt-siden»).
+
 ## Knapper og eksterne lenker (gjennomført, gjelder alle sider)
 
 - **Knappestiler (regel, se CLAUDE.md):** fylte terrakottaknapper (`.btn`) brukes til snarveier internt på siden (hopp til en seksjon). Kantknapper (`.btn-ghost`, gjennomsiktig bakgrunn, terrakotta kant/tekst, fylles ved hover) brukes til lenker som går ut av nettstedet, f.eks. kart. Brukt på om-ofa.html og kontakt.html sine «Vis i kart»-knapper i dag.
