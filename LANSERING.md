@@ -69,6 +69,9 @@ Tips til endringer som dukker opp mens testen pågår. Nye punkter legges neders
   - Bildetekst (synlig, med `.photo-credit`, nederst i toppdelen eller rett under ingressen): «Frisyre: Hanna Sævold - Foto: OFA». Navnet skal ikke ligge i alt-tekst, fordi bakgrunnsbildet ikke har alt-tekst og navnet skal være synlig for alle. Sjekk kontrasten mot bildet når det bygges.
   - Det rensede bildet, den ferdige WebP-filen og skriptene ligger lokalt i `rabilder/forside-bakgrunn/` (ikke i Git).
   - Lys forside er valgt (2026-12-10). Må godkjennes av begge.
+- [x] 2026-12-10: **Gjennomført 2026-12-10, godkjent av begge.** «Lurer du på noe?» på forsiden skal skille seg fra de tre lenkekortene over (før hadde alle samme terrakottastrek). Valgt variant: fylt grå boks (`.kontaktboks--fylt`) uten strek, med sentrert tekst og overskrift. På PC er boksen 600 px bred og midtstilt; på mobil fyller den bredden rett etter «Fagene våre». Lenkene er mørke og understreket, fordi terrakotta blir for svakt mot grått.
+  - Vurdert og valgt bort: grått bånd i full bredde (lignet fortsatt på kortene) og terrakottabånd med hvit tekst (fargen krasjet med bakgrunnsbildet i toppdelen).
+  - Ny variant av Kontaktboks, ført inn i BYGGEPLAN.md (type 9). Gjelder kun forsiden.
 - [ ] 2026-12-10: Vurder «Vanlige spørsmål» (FAQ) for bedrifter og for lærlinger.
   - Anbefalt plassering: én FAQ på hver av sidene for-laerebedrifter.html og for-laerlinger.html, nederst rett før «Kontakt oss», med en snarveiknapp «Vanlige spørsmål» øverst. Ikke på kontakt.html – målgruppene lurer på ulike ting, og svarene bør stå der spørsmålene oppstår. Spørsmål som gjelder begge, står på begge sider (samme mønster som stegmodellen).
   - «Lurer du på noe?» på forsiden får lenker til begge FAQ-ene når de finnes. kontakt.html kan få én linje som viser vei til dem.
