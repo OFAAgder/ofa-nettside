@@ -41,7 +41,7 @@ Ny oppbygging besluttet 2026-12-10 (se LANSERING.md, «Innspill underveis»):
 3. "Dette får dere som medlem" – Tekstkort (type 4, 6 bokser: Trygghet, Kvalitet i opplæringen, Faglig støtte og vurdering, Modulprøver med ekstern sensor – frisørfaget, Kurs for faglige ledere og instruktører, Teoridager og kurs for lærlingene), fremhevet med grå bakgrunn (`.fremhevet-bakgrunn`/`.fremhevet-innhold`), i fag-seksjon-ramme
 4. "Lærlingtilskudd og andel til bedrift" – Tekstseksjon (type 10) – **ikke** i fag-seksjon-ramme (ingen `.fag-section`-klasse på denne seksjonen)
 5. "Opplæringsløp for voksne" – Tekstseksjon (type 10, liste med tre punkter), i fag-seksjon-ramme
-6. "Lurer dere på noe?" – Spørsmål og svar (type 13), `id="vanlige-sporsmal"`, med undertittelen «Vanlige spørsmål og svar». Snarveiknappen «Vanlige spørsmål» ligger sist i knapperaden øverst. **Skjult (`hidden`) på både seksjonen og knappen til det ekte innholdet er lagt inn** (besluttet 2026-12-10).
+6. "Lurer dere på noe?" – Spørsmål og svar (type 13), `id="vanlige-sporsmal"`, med undertittelen «Vanlige spørsmål og svar». Snarveiknappen «Vanlige spørsmål» ligger sist i knapperaden øverst. 8 spørsmål (innhold fra Anne Lene og Tonje, lagt inn og synlig fra 2026-12-11). Henvisningene til «Lærlingtilskudd og andel til bedrift» i svarene lenker til `#hva-koster-det`.
 7. "Kontakt oss" (`id="kontakt-oss"`) – Kontaktboks (type 9), egen avsluttende seksjon uten fag-seksjon-ramme. Det finnes ingen kryss-lenke til for-laerlinger.html på denne siden (motsatt vei – for-laerlinger.html har en kryss-lenke hit, se punkt 6 der).
 
 ### 5. for-laerlinger.html
@@ -49,7 +49,7 @@ Ny oppbygging besluttet 2026-12-10 (se LANSERING.md, «Innspill underveis»):
 2. "Bli lærling" – "Veien til fag- og svennebrev" (Stegmodell, type 11: 2+2-modellen) + 1+3-fotnote + Tekstseksjon ("Søk læreplass"), i fag-seksjon-ramme
 3. "Andre veier til fag- og svennebrev" – Tekstseksjon (type 10), i fag-seksjon-ramme. **Flyttet opp, over "Dette får du som lærling hos oss" (2026-11-23)**, etter ønske fra bruker.
 4. "Dette får du som lærling hos oss" – Tekstseksjon (intro) + Tekstkort (type 4, fordeler), fremhevet med grå bakgrunn (`.fremhevet-bakgrunn`/`.fremhevet-innhold`), i fag-seksjon-ramme
-5. "Lurer du på noe?" – Spørsmål og svar (type 13), `id="vanlige-sporsmal"`, med undertittelen «Vanlige spørsmål og svar». Snarveiknappen «Vanlige spørsmål» ligger sist i knapperaden øverst. **Skjult (`hidden`) på både seksjonen og knappen til det ekte innholdet er lagt inn** (besluttet 2026-12-10).
+5. "Lurer du på noe?" – Spørsmål og svar (type 13), `id="vanlige-sporsmal"`, med undertittelen «Vanlige spørsmål og svar». Snarveiknappen «Vanlige spørsmål» ligger sist i knapperaden øverst. 9 spørsmål (innhold fra Anne Lene og Tonje, lagt inn og synlig fra 2026-12-11).
 6. "Kontakt oss" (`id="kontakt-oss"`) – Tekstkort (type 4, kontaktpersoner) + Kontaktboks (type 9)
 7. Avsluttende kryss-lenke (til for-laerebedrifter.html) – Tekstseksjon (type 10). **Fra 2026-12-01:** en ren tekstlenke «Se hvordan lærlinghverdagen ser ut» til `om-ofa.html#fra-hverdagen-var` ligger i samme seksjon, rett over kryss-lenken til for-laerebedrifter.html. Skjult (`hidden`, klassen `galleri-lenke`) til galleriet har minst ett bilde.
 
@@ -179,7 +179,8 @@ Ligger ikke i `main` lenger – se "Aktuelt-siden" og "Lansering" for mekanikken
 - **Ingen JavaScript.** Alle spørsmål er lukket når siden åpnes (ingen `open`-attributt). Ingen animasjon.
 - **Utseende:** spørsmålene står under hverandre, skilt med tynne grå streker (#e0dcd3). Spørsmålsteksten er fet, med et «+» i `--accent-dark` til høyre som blir «−» når svaret er åpent. Hver spørsmålslinje er minst 44 px høy. Svarteksten har maks bredde ca. 70 tegn.
 - **Tilgjengelighet:** spørsmålene er ikke overskrifter (en overskrift inni `<summary>` kan gjøre at skjermlesere ikke oppfatter den som en knapp). «+»/«−» er skjult for skjermlesere. Standard fokusmarkering beholdes. Enter og mellomrom åpner og lukker.
-- **Skjult til ekte innhold finnes:** så lenge seksjonen bare har plassholdere (`[Plassholder: ...]`), har både seksjonen og snarveiknappen `hidden` i HTML-en. `hidden` fjernes når det ekte innholdet legges inn. Ikke finn på spørsmål eller svar – innholdet kommer fra Anne Lene og Tonje, og ubekreftet innhold merkes `<!-- SJEKK -->`.
+- **Status 2026-12-11:** ekte innhold er lagt inn på begge sidene, og `hidden` er fjernet. Fagbrev.io lenkes første gang det nevnes i hvert svar (ny fane, skjult tekst for skjermlesere), og eksterne lenker følger samme mønster.
+- **Skjult til ekte innhold finnes (regel for nye seksjoner av denne typen):** så lenge seksjonen bare har plassholdere (`[Plassholder: ...]`), har både seksjonen og snarveiknappen `hidden` i HTML-en. `hidden` fjernes når det ekte innholdet legges inn. Ikke finn på spørsmål eller svar – innholdet kommer fra Anne Lene og Tonje, og ubekreftet innhold merkes `<!-- SJEKK -->`.
 - **Senere:** når seksjonene vises, får «Lurer du på noe?» på forsiden lenker hit (se index.html, punkt 3).
 
 ## Footer – sosiale medier (gjennomført, tekstlenker)
