@@ -7,7 +7,7 @@ Dette er byggeplanen for struktur på OFA-nettsiden. Den er fasiten: endringer i
 ### 1. index.html
 Ny oppbygging besluttet 2026-12-10 (se LANSERING.md, «Innspill underveis»):
 1. Hero – Sidetopp – forside (type 1), med dempet bakgrunnsbilde i full skjermbredde. Bildeteksten «Frisyre: Hanna Sævold - Foto: OFA» (`.photo-credit`) står rett under bildeområdet, på vanlig bakgrunn.
-2. "Våre tjenester" – Lenkekort (type 5) i rekkefølgen For lærling, For bedrifter, Fagene våre, med 2–3 setninger hver.
+2. "Våre tjenester" – Lenkekort (type 5) i rekkefølgen For lærlinger, For bedrifter, Fagene våre, med 2–3 setninger hver.
 3. "Lurer du på noe?" – Kontaktboks (type 9), fylt variant (`.kontaktboks--fylt`, se type 9), med telefonnummer og tekstlenken «Ta kontakt →» til kontakt.html. Erstatter den tidligere CTA-knappen «Ta kontakt» (`.hero-cta`). Fra 2026-12-11 har boksen også lenkene «Vanlige spørsmål for lærlinger →» og «Vanlige spørsmål for bedrifter →» (til `#vanlige-sporsmal` på for-laerlinger.html og for-laerebedrifter.html), rett under innledningssetningen.
 
 ### 2. om-ofa.html
@@ -45,6 +45,7 @@ Ny oppbygging besluttet 2026-12-10 (se LANSERING.md, «Innspill underveis»):
 7. "Kontakt oss" (`id="kontakt-oss"`) – Kontaktboks (type 9), egen avsluttende seksjon uten fag-seksjon-ramme. Det finnes ingen kryss-lenke til for-laerlinger.html på denne siden (motsatt vei – for-laerlinger.html har en kryss-lenke hit, se punkt 6 der).
 
 ### 5. for-laerlinger.html
+**Sidenavn endret 2026-12-11:** vises nå som «For lærlinger» i meny, bunntekst, `<title>`, `<h1>` og kortet på forsiden på alle 8 sider (var «For lærling»), slik at det passer med «For bedrifter». Filnavnet `for-laerlinger.html` er bevisst uendret. Andre lenker til siden har egne beskrivende tekster og er ikke endret.
 1. H1 + intro – Sidetopp – underside (type 2) + Snarveier (type 7, rekkefølge: Jeg vil bli lærling, Jeg er voksen eller har fagbrev fra før, Dette får du som lærling hos oss – oppdatert 2026-11-23 for å følge ny seksjonsrekkefølge)
 2. "Bli lærling" – "Veien til fag- og svennebrev" (Stegmodell, type 11: 2+2-modellen) + 1+3-fotnote + Tekstseksjon ("Søk læreplass"), i fag-seksjon-ramme
 3. "Andre veier til fag- og svennebrev" – Tekstseksjon (type 10), i fag-seksjon-ramme. **Flyttet opp, over "Dette får du som lærling hos oss" (2026-11-23)**, etter ønske fra bruker.
