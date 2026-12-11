@@ -221,6 +221,8 @@ Ligger ikke i `main` lenger – se "Aktuelt-siden" og "Lansering" for mekanikken
 
 ## Fremhevet bakgrunn – `.fremhevet-bakgrunn`/`.fremhevet-innhold` (regel, delvis gjennomført)
 
+- **Full bredde uten sidelengs rulling (rettet 2026-12-11):** båndene og bakgrunnsbildet på forsiden (seksjonstype 1) brukte `100vw`, som inkluderer rullefeltet. På PC-er med synlig rullefelt (de fleste Windows-maskiner) ble siden da ca. 8 px for bred og kunne skyves sidelengs. Nå er `<body>` satt som målestokk (`container-type: inline-size`), og elementene bruker `100cqw` / `50cqw`, som er bredden av det synlige området uten rullefelt. `100vw` står igjen som reserve for eldre nettlesere, sammen med `overflow-x: clip` på `body:has(.hero-bilde)` og `body:has(.fremhevet-bakgrunn)`. Nye elementer i full bredde skal bruke samme teknikk.
+
 - **Regel (2026-11-23):** seksjoner med tekstbokser som har en vertikal terrakotta-linje til venstre (`.card` – Tekstkort, og `.kontaktboks` – Kontaktboks, begge `border-left: 3px solid var(--accent)`) skal fremheves likt med grå full-bredde bakgrunn (`.fremhevet-bakgrunn` på `<section>`, `.fremhevet-innhold` på en `<div>` rundt innholdet, se CSS-klassene – allerede i bruk på for-laerebedrifter.html og for-laerlinger.html).
 - **Gjennomført:**
   - for-laerebedrifter.html: "Dette får dere som medlem" (allerede fra før).

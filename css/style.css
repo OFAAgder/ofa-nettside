@@ -49,6 +49,11 @@ body {
   background-color: var(--bg);
   color: var(--text);
   line-height: 1.6;
+  /* Gjør body til målestokk for 100cqw: bredden av det synlige området
+     uten rullefelt. Brukes av elementer i full bredde (bakgrunnsbildet på
+     forsiden og .fremhevet-bakgrunn), slik at de ikke blir bredere enn
+     skjermen på PC-er med synlig rullefelt. */
+  container-type: inline-size;
 }
 
 h1, h2, h3 {
@@ -293,16 +298,21 @@ main {
   position: absolute;
   top: 0;
   bottom: 0;
-  left: calc(50% - 50vw);
+  left: calc(50% - 50vw); /* reserve for eldre nettlesere */
   right: calc(50% - 50vw);
+  left: calc(50% - 50cqw);
+  right: calc(50% - 50cqw);
   z-index: -1;
   background:
     linear-gradient(to bottom, rgba(251, 249, 245, 0) 75%, var(--bg) 100%),
     url("../images/forside-topp.webp") center 35% / cover no-repeat;
 }
 
-body:has(.hero-bilde) {
-  overflow-x: clip; /* hindrer sideveis rulling fra full-bredde-bildet */
+/* Reserve for eldre nettlesere uten cqw: hindrer sideveis rulling fra
+   elementer i full bredde. */
+body:has(.hero-bilde),
+body:has(.fremhevet-bakgrunn) {
+  overflow-x: clip;
 }
 
 .hero .photo-credit {
@@ -915,7 +925,8 @@ section:has(> .kontaktboks--fylt) > h2 {
 
 .fremhevet-bakgrunn {
   background-color: #e0dcd3;
-  width: 100vw;
+  width: 100vw; /* reserve for eldre nettlesere */
+  width: 100cqw;
   position: relative;
   left: 50%;
   transform: translateX(-50%);
