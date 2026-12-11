@@ -77,7 +77,7 @@ Tips til endringer som dukker opp mens testen pågår. Nye punkter legges neders
   - **Innhold lagt inn 2026-12-11:** 9 spørsmål for lærlinger og 8 for bedrifter, tekst fra Anne Lene og Tonje. `hidden` er fjernet på seksjonene og snarveiknappene. Fagbrev.io og Udir-lenkene åpnes i ny fane. Henvisningene til «Lærlingtilskudd og andel til bedrift» lenker til den seksjonen.
   - Samtidig rettet: «Basistilskudd II» beskrives nå som tilskudd for lærlinger som ikke kommer rett fra videregående (ikke «voksne»), og «Ta kontakt» i innledningen på for-laerlinger.html hopper til «Kontakt oss» (gikk før til «Andre veier»).
   - Sjekket 2026-12-11: «Lærlingtilskudd og andel til bedrift» nevner ikke regelen om at det ikke gis tilskudd ved to sluttkompetanser (faller bort i Agder fra 2027), og regelen står ingen andre steder på nettsiden. Ingenting å endre.
-  - Lenker fra «Lurer du på noe?» på forsiden: egen commit.
+  - Lenker fra «Lurer du på noe?» på forsiden (2026-12-11): «Vanlige spørsmål for lærlinger →» og «Vanlige spørsmål for bedrifter →», rett under innledningssetningen i boksen.
   - Anbefalt plassering: én FAQ på hver av sidene for-laerebedrifter.html og for-laerlinger.html, nederst rett før «Kontakt oss», med en snarveiknapp «Vanlige spørsmål» øverst. Ikke på kontakt.html – målgruppene lurer på ulike ting, og svarene bør stå der spørsmålene oppstår. Spørsmål som gjelder begge, står på begge sider (samme mønster som stegmodellen).
   - «Lurer du på noe?» på forsiden får lenker til begge FAQ-ene når de finnes. kontakt.html kan få én linje som viser vei til dem.
   - Krever ny seksjonstype («Vanlige spørsmål», `<details>`/`<summary>` uten JavaScript), som må inn i BYGGEPLAN.md og godkjennes av begge.

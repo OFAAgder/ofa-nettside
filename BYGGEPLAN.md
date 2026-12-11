@@ -8,7 +8,7 @@ Dette er byggeplanen for struktur på OFA-nettsiden. Den er fasiten: endringer i
 Ny oppbygging besluttet 2026-12-10 (se LANSERING.md, «Innspill underveis»):
 1. Hero – Sidetopp – forside (type 1), med dempet bakgrunnsbilde i full skjermbredde. Bildeteksten «Frisyre: Hanna Sævold - Foto: OFA» (`.photo-credit`) står rett under bildeområdet, på vanlig bakgrunn.
 2. "Våre tjenester" – Lenkekort (type 5) i rekkefølgen For lærling, For bedrifter, Fagene våre, med 2–3 setninger hver.
-3. "Lurer du på noe?" – Kontaktboks (type 9), fylt variant (`.kontaktboks--fylt`, se type 9), med telefonnummer og tekstlenken «Ta kontakt →» til kontakt.html. Erstatter den tidligere CTA-knappen «Ta kontakt» (`.hero-cta`). Når FAQ-ene på For bedrifter og For lærling finnes, får boksen lenker til dem også.
+3. "Lurer du på noe?" – Kontaktboks (type 9), fylt variant (`.kontaktboks--fylt`, se type 9), med telefonnummer og tekstlenken «Ta kontakt →» til kontakt.html. Erstatter den tidligere CTA-knappen «Ta kontakt» (`.hero-cta`). Fra 2026-12-11 har boksen også lenkene «Vanlige spørsmål for lærlinger →» og «Vanlige spørsmål for bedrifter →» (til `#vanlige-sporsmal` på for-laerlinger.html og for-laerebedrifter.html), rett under innledningssetningen.
 
 ### 2. om-ofa.html
 1. Sidetopp – underside (type 2), bygget som en egen grid-komponent (`.om-topp-grid`) for innledning og knapper:
@@ -181,7 +181,7 @@ Ligger ikke i `main` lenger – se "Aktuelt-siden" og "Lansering" for mekanikken
 - **Tilgjengelighet:** spørsmålene er ikke overskrifter (en overskrift inni `<summary>` kan gjøre at skjermlesere ikke oppfatter den som en knapp). «+»/«−» er skjult for skjermlesere. Standard fokusmarkering beholdes. Enter og mellomrom åpner og lukker.
 - **Status 2026-12-11:** ekte innhold er lagt inn på begge sidene, og `hidden` er fjernet. Fagbrev.io lenkes første gang det nevnes i hvert svar (ny fane, skjult tekst for skjermlesere), og eksterne lenker følger samme mønster.
 - **Skjult til ekte innhold finnes (regel for nye seksjoner av denne typen):** så lenge seksjonen bare har plassholdere (`[Plassholder: ...]`), har både seksjonen og snarveiknappen `hidden` i HTML-en. `hidden` fjernes når det ekte innholdet legges inn. Ikke finn på spørsmål eller svar – innholdet kommer fra Anne Lene og Tonje, og ubekreftet innhold merkes `<!-- SJEKK -->`.
-- **Senere:** når seksjonene vises, får «Lurer du på noe?» på forsiden lenker hit (se index.html, punkt 3).
+- **Lenker fra forsiden (gjennomført 2026-12-11):** «Lurer du på noe?» på forsiden lenker til begge seksjonene (se index.html, punkt 3).
 
 ## Footer – sosiale medier (gjennomført, tekstlenker)
 
