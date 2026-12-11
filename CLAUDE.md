@@ -39,6 +39,8 @@ Nettsiden skal følge WCAG 2.1 nivå AA. Dette gjelder alt arbeid fremover, ikke
 - Tekst skal ha kontrast på minst 4,5:1 mot bakgrunnen (3:1 for stor tekst). Sjekk ved alle fargeendringer.
 - Ikke fjern standard fokusmarkering (`outline`) uten å erstatte med en tydelig alternativ fokusstil.
 - Lenker skal skilles fra vanlig tekst med mer enn bare farge (f.eks. understreking), og aktiv side i menyen skal markeres med mer enn bare farge (f.eks. også fet skrift).
+- Dekorative tegn som piler (→) skal alltid ligge i `<span aria-hidden="true">`, slik at skjermlesere ikke leser dem opp.
+- Lenketekster skal være unike og beskrivende for skjermlesere (WCAG 2.4.4). Korte synlige tekster som «Les mer» får en skjult forklaring rett etter, f.eks. `Les mer<span class="visually-hidden"> om fagene våre</span>`. Den synlige teksten skal stå først, slik at skjermleserens navn begynner med det som vises (WCAG 2.5.3).
 - Lenker som åpnes i ny fane (`target="_blank"`) skal ha en skjult tekst for skjermlesere som sier det, f.eks. `<span class="visually-hidden"> (åpnes i ny fane)</span>` rett før `</a>`.
 - Hvit tekst skal alltid stå på `--accent-dark`, aldri på `--accent` (gir 5,1:1 mot 3,6:1 – `--accent` alene er for lys til hvit tekst). Samme regel som i profilgrunnlaget.
 
