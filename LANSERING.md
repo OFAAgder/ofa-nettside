@@ -9,6 +9,7 @@ Dette er oppgavene som må gjøres idet nettsiden lanseres for alvor (blir synli
 - [ ] Sjekk `aktuelt`-branchen: er lanseringsbetingelsen oppfylt (minst to ekte, publiserte saker)?
   - Hvis ja: flett `aktuelt`-branchen inn i `main`, og legg tilbake menylenkene (header-nav og footer-sidelenker) til Aktuelt på alle 8 sider, i samme push.
   - Rett plassholderteksten i aktuelt.html om Instagram-innhold til en ren lenke før fletting – den er i strid med regelen om at sosiale medier kun skal lenkes til, aldri innebygges (se CLAUDE.md).
+  - **Hamburgermenyen (notert 2026-12-11):** når Aktuelt-lenken legges inn i menyen, skal grensen for hamburgermenyen (i dag 820 px, `@media (max-width: 819px)` i stilarket) heves slik at PC-menyen har minst 40 px ledig plass ved den nye grensen. Uten Aktuelt er det 79 px ledig ved 820 px, og Aktuelt tar ca. 75 px. Menyen skal testes på nytt i et ekte vindu med synlig rullefelt, på alle sider. aktuelt.html må også få knappen og skriptlinjen for menyen (se BYGGEPLAN.md «Toppmeny»). Oppdater BYGGEPLAN.md med ny grense.
   - Hvis nei: la aktuelt.html bli liggende på egen branch, og vent til neste lanseringsvurdering.
 - [ ] Gå gjennom alle `<!-- SJEKK -->`-markeringer i kodebasen og bekreft at informasjonen stemmer (telefon, org.nr., priser, frister, prosesser), eller rett den. Fjern markeringen når innholdet er bekreftet.
 - [ ] Skriv ordentlig alt-tekst for frisørfaget- og blomsterdekoratørfaget-bildene på fagene-vare.html (står foreløpig som `[Plassholder: ...]`).
