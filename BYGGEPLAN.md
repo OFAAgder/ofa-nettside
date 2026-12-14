@@ -47,7 +47,7 @@ Ny oppbygging besluttet 2026-12-10 (se LANSERING.md, «Innspill underveis»):
 
 ### 5. for-laerlinger.html
 **Sidenavn endret 2026-12-11:** vises nå som «For lærlinger» i meny, bunntekst, `<title>`, `<h1>` og kortet på forsiden på alle 8 sider (var «For lærling»), slik at det passer med «For bedrifter». Filnavnet `for-laerlinger.html` er bevisst uendret. Andre lenker til siden har egne beskrivende tekster og er ikke endret.
-1. H1 + intro – Sidetopp – underside (type 2) + Snarveier (type 7, 4 knapper: Jeg vil bli lærling, Andre veier til fagbrev, Lærling hos oss, Vanlige spørsmål – rekkefølgen følger seksjonene; kortere knappetekst fra 2026-12-14, se type 7)
+1. H1 + intro – Sidetopp – underside (type 2) + Snarveier (type 7, 4 knapper: Jeg vil bli lærling, Andre veier til fagbrev, Dette får du, Vanlige spørsmål – rekkefølgen følger seksjonene; kortere knappetekst fra 2026-12-14, se type 7)
 2. "Bli lærling" – "Veien til fag- og svennebrev" (Stegmodell, type 11: 2+2-modellen) + 1+3-fotnote + Tekstseksjon ("Søk læreplass"), i fag-seksjon-ramme
 3. "Andre veier til fag- og svennebrev" – Tekstseksjon (type 10), i fag-seksjon-ramme. **Flyttet opp, over "Dette får du som lærling hos oss" (2026-11-23)**, etter ønske fra bruker.
 4. "Dette får du som lærling hos oss" – Tekstseksjon (intro) + Tekstkort (type 4, 6 bokser i to rader på PC: Vi følger deg opp, Noen å snakke med, Fagbrev.io / Teoridager, Modulprøver og modulprosjekter, Forberedelse til fag- og svenneprøven. Boksen «Modulprøver og modulprosjekter» kom til og rekkefølgen ble endret 2026-12-14; samme rekkefølge på mobil), fremhevet med grå bakgrunn (`.fremhevet-bakgrunn`/`.fremhevet-innhold`), i fag-seksjon-ramme
@@ -138,7 +138,7 @@ Ligger ikke i `main` lenger – se "Aktuelt-siden" og "Lansering" for mekanikken
 - Brukes: fagene-vare, for-laerebedrifter, for-laerlinger, om-ofa (6 knapper: Hvem møter du?, Hva gjør vi?, Vår historie, Fra hverdagen vår, Vi samarbeider med, Her finner du oss).
 - **PC og nettbrett (fra 700 px):** fylte terrakottaknapper (`.btn`), som før.
 - **Mobil (under 700 px), besluttet 2026-12-14:** snarveiene vises som lyse knapper, to i bredden: grå bakgrunn (#e0dcd3), mørk tekst (`--text`, 11,3:1) og 1 px kant i `--muted-text` (ca. 5,3:1 mot sidebakgrunnen, over kravet på 3:1 for knappekanter), slik at de tydelig ser ut som knapper. Minst 44 px høye. Litt mindre skrift (0,9rem). Mye lavere enn de fylte knappene (f.eks. 167 mot 281 px på for-laerebedrifter.html), og konkurrerer ikke med innholdet.
-- **Korte knappetekster:** knappeteksten kan være en kortere versjon av seksjonsoverskriften (maks ca. 20 tegn), slik at den får plass i halv bredde. Seksjonsoverskriftene endres ikke. Fra 2026-12-14: «Medlemsfordeler» (seksjonen «Dette får dere som medlem»), «Lærlingtilskudd» («Lærlingtilskudd og andel til bedrift») og «Lærling hos oss» («Dette får du som lærling hos oss»). «Blomsterdekoratørfaget» har myke bindestreker (`&shy;`), slik at ordet kan deles på smale skjermer.
+- **Korte knappetekster:** knappeteksten kan være en kortere versjon av seksjonsoverskriften (maks ca. 20 tegn), slik at den får plass i halv bredde. Seksjonsoverskriftene endres ikke. Fra 2026-12-14: «Medlemsfordeler» (seksjonen «Dette får dere som medlem»), «Lærlingtilskudd» («Lærlingtilskudd og andel til bedrift») og «Dette får du» («Dette får du som lærling hos oss»). «Blomsterdekoratørfaget» har myke bindestreker (`&shy;`), slik at ordet kan deles på smale skjermer.
 
 ### 8. Tidslinje (`.tidslinje`)
 - Brukes: for-laerebedrifter, for-laerlinger.
