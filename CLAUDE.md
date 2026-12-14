@@ -15,7 +15,7 @@
 - Sosiale medier: kun lenker, aldri innebygd innhold. Ikoner lagres lokalt.
 - Plassholdertekst skrives alltid [Plassholder: ...].
 - Alt faktainnhold som ikke er bekreftet (telefon, org.nr., priser, frister, prosesser) markeres med <!-- SJEKK -->.
-- Bilder lagres som WebP.
+- Bilder lagres som WebP. Unntak: favicon-ene og `apple-touch-icon.png` skal være PNG.
 
 ## Design
 

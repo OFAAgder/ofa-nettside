@@ -17,15 +17,15 @@ Ny oppbygging besluttet 2026-12-10 (se LANSERING.md, «Innspill underveis»):
    - **Sitat (type 14, 2026-12-14):** sitatet fra Eva Moi, styreleder i OFA, står i en `.sitat-gruppe` i `.om-topp-grid`. På mobil (under 820 px) ligger det etter snarveiknappene, slik at sideoppbygningen (overskrift, innledning, snarveier, innhold) holdes. Fra 820 px står innledningen og knappene til venstre (3/5 av bredden) og sitatet til høyre (2/5), slik at den tomme høyre halvdelen er tatt i bruk.
    - Snarveier (type 7, 6 knapper: Hvem møter du?, Hva gjør vi?, Vår historie, Fra hverdagen vår, Vi samarbeider med, Her finner du oss) – ligger under innledningen, egen rad, full bredde. «Fra hverdagen vår»-knappen er skjult med `hidden` til bildegalleriet har minst ett bilde, se punkt 4b under.
    - Setningen "Vi holder til i Kartheia 5..." er fjernet fra innledningen – informasjonen ligger nå som ingress til kartknappen i "Her finner du oss" nederst på siden i stedet.
-   - **Skiltbildet (`images/skilt-kartheia-web.jpg`) er fjernet fra sidetoppen (2026-11-23)**, etter brukers vurdering av at bildet ikke fungerte godt nok. Sidetoppen hadde tidligere et topartsoppsett (innledning + skiltbilde side om side fra 700px), som nå er forenklet til én kolonne siden skiltbildet er borte. Bildefilene (`images/skilt-kartheia-web.jpg` og originalen `images/Skilt kartheia.jpg`) er ikke slettet, kun tatt ut av siden, i tilfelle de får en annen bruk senere.
-   - **Bildet av lokalene (`images/ofa-lokaler-web.jpg`) og «Vis i kart»-knappen lå tidligere i sidetoppen, flyttet til egen "Her finner du oss"-seksjon nederst på siden (2026-11-23)** – se punkt 7 under.
+   - **Skiltbildet (`images/skilt-kartheia-web.jpg`) er fjernet fra sidetoppen (2026-11-23)**, og filen er slettet fra lageret 2026-12-14 (originalen ligger i `rabilder/`), etter brukers vurdering av at bildet ikke fungerte godt nok. Sidetoppen hadde tidligere et topartsoppsett (innledning + skiltbilde side om side fra 700px), som nå er forenklet til én kolonne siden skiltbildet er borte. Bildefilene (`images/skilt-kartheia-web.jpg` og originalen `images/Skilt kartheia.jpg`) er ikke slettet, kun tatt ut av siden, i tilfelle de får en annen bruk senere.
+   - **Bildet av lokalene (`images/ofa-lokaler-web.webp`) og «Vis i kart»-knappen lå tidligere i sidetoppen, flyttet til egen "Her finner du oss"-seksjon nederst på siden (2026-11-23)** – se punkt 7 under.
 2. "Hvem møter du?" – bilde av Anne Lene og Tonje (flyttet fra sidetoppen) + to profiltekster (Tonje, Anne Lene – samme overskriftsnivå og stil, `<h3>` uten egen klasse på begge) + lenke til kontaktsiden, i et topartsoppsett (`.bilde-tekst-grid`, ny klasse): bilde til venstre og tekst til høyre fra nettbrettbredde (≥700px), loddrett midtstilt (`align-items: center`) med `column-gap: 2rem`, stablet på mobil (uendret der: full bredde, `gap: 1.5rem`)
 3. "Hva gjør vi?" – Tekstkort (type 4), fremhevet med grå bakgrunn (`.fremhevet-bakgrunn`/`.fremhevet-innhold`, 2026-11-23) – samme fremhevingsmønster som "Dette får dere som medlem" (for-laerebedrifter.html) og "Dette får du som lærling hos oss" (for-laerlinger.html), se ny regel under "Fremhevet bakgrunn" lenger ned
 4. "Vår historie" – Tekstseksjon (type 10), enkel liste med årstall i fet skrift (samme listestil som "Andre veier til fag- og svennebrev" på for-laerlinger.html og for-laerebedrifter.html)
 4b. "Fra hverdagen vår" (ny, 2026-12-01, flyttet hit fra fagene-vare.html) – Bildegalleri med lightbox (ny seksjonstype, se under), i fag-seksjon-ramme. Ligger mellom "Vår historie" og "Styret".
 5. "Styret" – Tekstseksjon (type 10), lenke til styreoversikt i Brønnøysundregisteret (ingen navn/personopplysninger skrevet på siden selv – kun utgående lenke til offentlig register, samme mønster som lenkene i "Vi samarbeider med")
 6. "Vi samarbeider med" – Tekstseksjon (type 10)
-7. "Her finner du oss" (ny, 2026-11-23) – Tekstseksjon (type 10), speilet av knapp i snarveiene på toppen. Rekkefølge: H2 → bilde av lokalene (`images/ofa-lokaler-web.jpg`, `.lokaler-foto`, full bredde, uten bildetekst/figcaption) → vanlig avsnitt med tekst om lokalene (tidligere bildetekst, nå en liten ingress foran kartknappen i stedet) → «Vis i kart»-knapp (`.btn-ghost`, samme Google Maps-søkelenke som før, `target="_blank"`, ingen innebygd kart). Siste seksjon på siden.
+7. "Her finner du oss" (ny, 2026-11-23) – Tekstseksjon (type 10), speilet av knapp i snarveiene på toppen. Rekkefølge: H2 → bilde av lokalene (`images/ofa-lokaler-web.webp`, `.lokaler-foto`, full bredde, uten bildetekst/figcaption) → vanlig avsnitt med tekst om lokalene (tidligere bildetekst, nå en liten ingress foran kartknappen i stedet) → «Vis i kart»-knapp (`.btn-ghost`, samme Google Maps-søkelenke som før, `target="_blank"`, ingen innebygd kart). Siste seksjon på siden.
 
 ### 3. fagene-vare.html
 1. H1 + intro («Vi har lærlinger i disse fagene:») + Snarveier (type 7, 3 knapper: Frisørfaget, Blomsterdekoratørfaget, Salgsfaget) – Sidetopp – underside (type 2)
@@ -310,11 +310,14 @@ Full gjennomgang av alle farge-/bakgrunnskombinasjoner i style.css (regnet ut WC
 
 ## Gjenstår (teknisk rydding, egen runde)
 
-- Fjern dødt CSS: all `form`/`form label`/`form input, textarea`-styling, og `.hero-image-placeholder` (brukes ikke lenger – om-ofa.html har fått et ekte bilde av lokalene i stedet, se "Sider").
-- Bildet `images/ofa-lokaler-web.jpg` er konvertert fra et HEIC-råbilde (`images/OFA LOKALER_1360.HEIC`, 5712×4284, brukerens eget bilde – ingen fotokreditering) til JPEG med macOS-verktøyet `sips`, siden verken WebP-konverteringsverktøy (`cwebp`, `ffmpeg`) eller Homebrew var tilgjengelig på maskinen. Croppet sentrert til 16:9 og skalert til 1400×787 px. Bør konverteres til WebP sammen med resten av bildene når det gjøres (se punktet om WebP-konvertering under).
+- **Gjennomført 2026-12-14 – WebP-konvertering og rydding:**
+  - Bilder i bruk er konvertert til WebP uten metadata: `ansatte-gruppe-web.webp` (1400 × 933, 168 → 48 KB) og `ofa-lokaler-web.webp` (1400 × 787, 179 → 66 KB) på om-ofa.html.
+  - Logoene er WebP (tapsfri, med gjennomsiktig bakgrunn): `ofa-logo-sort.webp` (1200 × 724, 34 KB) brukes nå både i toppen, bunnteksten og forsidetoppen. Forsiden brukte før en PNG på 5119 × 3090 px (216 KB). `fagbrev-logo.webp` (400 × 400) brukes i Fagbrev.io-knappen.
+  - **Unntak:** favicon-ene (`favicon-16.png`, `favicon-32.png`) og `apple-touch-icon.png` er beholdt som PNG, fordi nettlesere og iPhone forventer PNG for slike ikoner.
+  - Ubrukte filer slettet fra `images/`: de hvite logoene, de gamle PNG-logoene, `ansatte-moro-harklipp-web.jpg` og `skilt-kartheia-web.jpg`. Originalene til «moro»-bildet og skiltbildet ligger i `rabilder/`, og alle filene finnes i git-historikken.
+  - Dødt CSS fjernet: `form`/`form label`/`form input, textarea` og `.hero-image-placeholder`.
 - `#6a675e` er nå samlet i `--muted-text` (se Kontrastfiks over). Gjør `#e0dcd3` (border-/bakgrunnsfargen, 7 hardkodede forekomster per nå) om til en tilsvarende CSS-variabel (f.eks. `--border`).
 - Rett skriftvekt i `.tidslinje-steg` slik at den bruker samme font (Poppins) som resten av de fete elementene i komponenten, eller dokumenter bevisst hvorfor den skal bruke brødtekstfonten.
-- Konverter bilder til WebP (krav i PROSJEKTBRIEF.md, ikke oppfylt i dag – bildene er komprimert JPG).
 - Vurder nytt navn på `.fag-section`, siden den i praksis brukes som en generell rammeseksjon (ikke bare for "fag"-sider) rundt flere seksjonstyper (tekstseksjon, tekstkort, tidslinje).
 
 ## Forslag til rekkefølge (ikke bindende)
@@ -327,7 +330,7 @@ Full gjennomgang av alle farge-/bakgrunnskombinasjoner i style.css (regnet ut WC
    - Når vi kommer hit: bruker gir en liste over hva som ikke er bra med dagens avstander/skriftstørrelser. Basert på den listen foreslås konkrete skalaverdier, forslaget vises, og det ventes på godkjenning før noe endres.
 6. Footer: sosiale medier-tekstlenker (alle 8 sider, gjennomført) + nytt avsnitt i personvern.html (gjennomført).
 7. Plassholder/SJEKK-opprydding (aktuelt.html, personvern.html, kontakt.html, footer).
-8. Teknisk rydding (dødt CSS, skriftvekt i tidslinje, navn på `.fag-section`).
-9. WebP-konvertering.
+8. Teknisk rydding (dødt CSS – gjennomført 2026-12-14; skriftvekt i tidslinje, navn på `.fag-section`).
+9. WebP-konvertering – gjennomført 2026-12-14.
 10. Rett før lansering: sjekk om `aktuelt`-branchen har minst to ekte saker. Hvis ja: flett branchen inn i `main` og legg menylenkene tilbake på alle 8 sider, i samme push. Hvis nei: la branchen stå urørt og ikke flett den inn ennå.
 11. Ved selve lanseringen: fjern `noindex`-taggen fra alle 8 sider og oppdater `robots.txt`, samtidig som punkt 10 sjekkes – de to bør gjøres i samme push.

@@ -462,19 +462,6 @@ body:has(.fremhevet-bakgrunn) {
   }
 }
 
-.hero-image-placeholder {
-  background-color: #e8e3d8;
-  color: var(--text);
-  height: 320px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 8px;
-  margin-bottom: 2rem;
-  font-size: 0.95rem;
-  text-align: center;
-}
-
 .fagbilde-grid {
   display: grid;
   grid-template-columns: 1fr;
@@ -1006,28 +993,6 @@ th, td {
 
 th {
   font-weight: bold;
-}
-
-form {
-  max-width: 500px;
-  margin-top: 1.5rem;
-}
-
-form label {
-  display: block;
-  margin-bottom: 0.3rem;
-  font-weight: bold;
-}
-
-form input,
-form textarea {
-  width: 100%;
-  padding: 0.6rem;
-  margin-bottom: 1rem;
-  border: 1px solid #ccc;
-  border-radius: 4px;
-  font-family: inherit;
-  font-size: 1rem;
 }
 
 footer {
