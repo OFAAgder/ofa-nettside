@@ -54,6 +54,6 @@ Nettsiden skal følge WCAG 2.1 nivå AA. Dette gjelder alt arbeid fremover, ikke
   4. Claude beskjærer bildet kvadratisk (uten å kutte motivet), konverterer til WebP, lager en miniatyr og en større versjon (maks 1200 px), fjerner EXIF/GPS-metadata, og legger til én oppføring i `images/galleri/galleri-data.js`.
 - **Slik fjerner bruker et bilde:** si fra til Claude hvilket bilde som skal fjernes (eller slett bildefilene og den tilhørende oppføringen i `images/galleri/galleri-data.js` selv).
 - Er galleriet helt tomt, vises verken galleriseksjonen på om-ofa.html eller noen av lenkene til det (på fagene-vare.html, for-laerlinger.html og snarveiknappen på om-ofa.html) – det skjer automatisk ut fra datafilen.
-- Originalbilder og samtykker ligger i OneDrive-mappen, se SAMARBEIDSRUTINE.md. Kopier bildet inn i `rabilder/` lokalt før du ber Claude legge det inn.
+- Originalbilder og samtykker ligger i OneDrive-mappen, se SAMARBEIDSRUTINE.md. Kopier bildet inn i `rabilder/galleri/frisor/` eller `rabilder/galleri/blomster/` lokalt før du ber Claude legge det inn (andre bilder enn galleribilder legges rett i `rabilder/`). Originaler skal aldri ligge i `images/`.
 
 **Status og gjenstående arbeid:** se Gjenstår i BYGGEPLAN.md.

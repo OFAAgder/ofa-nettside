@@ -15,7 +15,7 @@ Kort sjekkliste for hver økt. Detaljerte regler (for Claude) står i CLAUDE.md.
 
 ## Bilder
 - Originalbilder og samtykker ligger i OneDrive (Teams) – OFA – General – Delte dokumenter – Nettside – Bilder. Bare Anne Lene og Tonje har tilgang.
-- Kopier bildet inn i `rabilder/` lokalt før du ber Claude legge det inn.
+- Kopier bildet inn i `rabilder/` lokalt før du ber Claude legge det inn. Galleribilder legges i `rabilder/galleri/frisor/` eller `rabilder/galleri/blomster/`, andre bilder rett i `rabilder/`. Hele `rabilder/` holdes utenfor lageret.
 - Oppgi alt-tekst, hvilket fag det gjelder, og bekreftelse på samtykke.
 
 ## Personvern
