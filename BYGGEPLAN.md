@@ -6,7 +6,7 @@ Dette er byggeplanen for struktur på OFA-nettsiden. Den er fasiten: endringer i
 
 ### 1. index.html
 Ny oppbygging besluttet 2026-12-10 (se LANSERING.md, «Innspill underveis»):
-1. Hero – Sidetopp – forside (type 1), med dempet bakgrunnsbilde i full skjermbredde. Bildeteksten «Frisyre: Hanna Sævold - Foto: OFA» (`.photo-credit`) står rett under bildeområdet, på vanlig bakgrunn.
+1. Hero – Sidetopp – forside (type 1), med dempet bakgrunnsbilde i full skjermbredde. Bildeteksten «Frisyre: Hanna Marie Sævold - Foto: OFA» (`.photo-credit`) står rett under bildeområdet, på vanlig bakgrunn.
 2. "Våre tjenester" – Lenkekort (type 5) i rekkefølgen For lærlinger, For bedrifter, Fagene våre, med 2–3 setninger hver.
 3. "Lurer du på noe?" – Kontaktboks (type 9), fylt variant (`.kontaktboks--fylt`, se type 9), med telefonnummer og tekstlenken «Ta kontakt →» til kontakt.html. Erstatter den tidligere CTA-knappen «Ta kontakt» (`.hero-cta`). Fra 2026-12-11 har boksen også lenkene «Vanlige spørsmål for lærlinger →» og «Vanlige spørsmål for bedrifter →» (til `#vanlige-sporsmal` på for-laerlinger.html og for-laerebedrifter.html), rett under innledningssetningen.
 

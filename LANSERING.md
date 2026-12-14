@@ -72,7 +72,7 @@ Tips til endringer som dukker opp mens testen pågår. Nye punkter legges neders
   - Bildet gjøres litt uskarpt og blandes 60 % med `--bg`. Teksten over bildet har da kontrast på minst 5,2:1. Lagres som WebP (ca. 20 kB) uten metadata. Originalbildet skal ikke inn i lageret.
   - Bildet viser et øvingshode, ikke en person, så samtykke trengs ikke.
   - Frisyren er laget til en konkurranse og kan være et åndsverk. Bidragsyteren har gitt skriftlig godkjenning til bruken og til at navnet hennes står på nettsiden (2026-12-10).
-  - Bildetekst (synlig, med `.photo-credit`, nederst i toppdelen eller rett under ingressen): «Frisyre: Hanna Sævold - Foto: OFA». Navnet skal ikke ligge i alt-tekst, fordi bakgrunnsbildet ikke har alt-tekst og navnet skal være synlig for alle. Sjekk kontrasten mot bildet når det bygges.
+  - Bildetekst (synlig, med `.photo-credit`, nederst i toppdelen eller rett under ingressen): «Frisyre: Hanna Marie Sævold - Foto: OFA». Navnet skal ikke ligge i alt-tekst, fordi bakgrunnsbildet ikke har alt-tekst og navnet skal være synlig for alle. Sjekk kontrasten mot bildet når det bygges.
   - Det rensede bildet, den ferdige WebP-filen og skriptene ligger lokalt i `rabilder/forside-bakgrunn/` (ikke i Git).
   - Lys forside er valgt (2026-12-10). Må godkjennes av begge.
 - [x] 2026-12-10: **Gjennomført 2026-12-10, godkjent av begge.** «Lurer du på noe?» på forsiden skal skille seg fra de tre lenkekortene over (før hadde alle samme terrakottastrek). Valgt variant: fylt grå boks (`.kontaktboks--fylt`) uten strek, med sentrert tekst og overskrift. På PC er boksen 600 px bred og midtstilt; på mobil fyller den bredden rett etter «Fagene våre». Lenkene er mørke og understreket, fordi terrakotta blir for svakt mot grått.
