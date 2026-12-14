@@ -5,7 +5,8 @@ Dette er oppgavene som må gjøres idet nettsiden lanseres for alvor (blir synli
 ## Rekkefølge for lansering (besluttet 2026-12-14)
 
 1. **Avklar og flytt til eget domene** (se punktet om eget domene under).
-   - **Domenet er kjøpt (notert 2026-12-14):** `ofagder.no`, kjøpt hos domene.no. Gjenstår: avklare drift (se steg 1 og 2 under) og koble domenet til nettsiden.
+   - **Domenet er kjøpt (notert 2026-12-14):** `ofagder.no`, kjøpt hos domene.no.
+   - **Drift besluttet 2026-12-14:** nettsiden blir liggende på GitHub Pages (ikke webhotell). `ofagder.no` skal pekes dit. Gjenstår: koble domenet til nettsiden.
 2. **Oppdater personvernsiden** med ny driftsleverandør/domene, hvis det endres.
 3. **Fjern `noindex` og oppdater `robots.txt`.** Søkemotorene skal ikke slippes inn før siden ligger på det endelige domenet.
 
@@ -30,7 +31,7 @@ Dette er oppgavene som må gjøres idet nettsiden lanseres for alvor (blir synli
   - Nytt faktainnhold som ikke er bekreftet, skal fortsatt merkes `<!-- SJEKK -->` (se CLAUDE.md).
 - [x] Skriv ordentlig alt-tekst for frisørfaget- og blomsterdekoratørfaget-bildene på fagene-vare.html. **Gjennomført 2026-12-14:** «Frisørlærling legger folie i håret til en kunde» og «Nærbilde av stifteteknikk på peon».
 - [x] **Gjennomført 2026-12-14:** 9 bilder (6 frisør, 3 blomster) er lagt inn, med alt-tekst, bildetekst og fotograf. Skriftlig samtykke fra alle avbildede er bekreftet av Anne Lene. Galleriet og lenkene til det vises nå. Legg inn bilder i galleriet «Fra hverdagen vår» på om-ofa.html (minst noen bilder, for å vise det tiltenkte resultatet). Galleriet og alle lenkene til det (fagene-vare.html, for-laerlinger.html, snarveiknappen på om-ofa.html) er bevisst skjult til da – se CLAUDE.md for fremgangsmåte og krav om samtykke.
-- [ ] **Steg 1 og 2:** domenet `ofagder.no` er kjøpt hos domene.no (2026-12-14). Ved overgang til eget domene: avklar om nettsiden fortsatt driftes av GitHub Pages (eget domene peker dit) eller flyttes til et webhotell. Ved flytting skal avsnittet om logger i personvern.html skrives om med ny driftsleverandør, og avsnittet om overføring til USA vurderes på nytt.
+- [ ] **Steg 1 og 2:** domenet `ofagder.no` er kjøpt hos domene.no (2026-12-14). **Besluttet 2026-12-14: nettsiden blir liggende på GitHub Pages, og domenet skal pekes dit.** Personvernsiden nevner GitHub Pages som driftsleverandør, men ikke domenet, og trenger derfor trolig ingen endring. Les den likevel gjennom ved overgangen. (Opprinnelig punkt: avklar om nettsiden fortsatt driftes av GitHub Pages eller flyttes til et webhotell.) Ved flytting skal avsnittet om logger i personvern.html skrives om med ny driftsleverandør, og avsnittet om overføring til USA vurderes på nytt.
 - [ ] **Hindrer ikke lansering.** **Sjekkpunkt: portrett av Eva Moi venter på skriftlig samtykke (2026-12-14).** Bildet er ferdig behandlet lokalt (`images/styreleder-web.webp`, 192 × 192 px, WebP uten metadata, original i `rabilder/Styreleder.png`) og satt inn ved navnet i sitatet på om-ofa.html (`<img class="sitat-portrett" … alt="">`), men er verken committet eller publisert. Når Eva har gitt skriftlig samtykke: commit bildet og linjen i om-ofa.html, og push etter godkjenning fra begge (personvern). Sitatet vises uten portrett til da.
 - [ ] Vurder om gjenstående punkter i BYGGEPLAN.md ("Gjenstår" og "Forslag til rekkefølge") bør fullføres før lansering, eller kan tas etterpå.
 - [ ] **Hindrer ikke lansering.** Oppdater beskrivelsen av Tonje på om-ofa.html: hun tar i dag (2026-12) utdanning som yrkesfaglærer i FBIE. Når hun er ferdig utlært (juni 2027), må teksten «og tar utdanning som yrkesfaglærer i frisør, blomster, interiør og eksponeringsdesign (FBIE)» rettes til at hun er ferdig utdannet yrkesfaglærer.
