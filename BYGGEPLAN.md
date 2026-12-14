@@ -303,6 +303,26 @@ Full gjennomgang av alle farge-/bakgrunnskombinasjoner i style.css (regnet ut WC
 - **Versjonsmerke på stilark og skript (regel, 2026-12-10):** alle sider laster `css/style.css`, `js/meny.js`, `js/galleri.js` og `images/galleri/galleri-data.js` med `?v=ÅÅÅÅ-MM-DD`. GitHub Pages lar nettlesere bruke lagrede filer i opptil 10 minutter, så uten merket kan en besøkende få ny side med gammelt stilark (sett 2026-12-10: menyknappen vistes som en grå standardknapp). **Når en av disse filene endres, oppdateres merket til dagens dato på alle 8 sider i samme commit.** Endres en fil flere ganger samme dag, legges en bokstav til (f.eks. `2026-12-10b`). Gjelder også aktuelt.html når den flettes inn.
 - **Ved overgang til eget domene:** avklar om nettsiden fortsatt driftes av GitHub Pages (eget domene peker dit) eller flyttes til et webhotell. Ved flytting skal avsnittet om logger i personvern.html skrives om med ny driftsleverandør, og avsnittet om overføring til USA vurderes på nytt.
 
+## Mulig fremtidig utvidelse: hudterapifaget (notert 2026-12-14)
+
+OFA kan på sikt bli opplæringskontor også for hudterapifaget. Ikke besluttet, og ingenting skal gjøres før det blir aktuelt. Dette er en strukturendring: BYGGEPLAN.md oppdateres først, og begge (Anne Lene og Tonje) må godkjenne før push.
+
+**Slik passer det inn (ingen ny side):**
+- Ny fagseksjon på fagene-vare.html med samme oppsett som de andre fagene (tekst, bilde, «I læretiden»), og ny snarveiknapp «Hudterapi» øverst på siden.
+- Rekkefølgen av seksjonene og plasseringen av stegmodellen må vurderes på nytt (se fagene-vare.html under «Sider»).
+
+**Tekst rundt om på nettstedet:** frisør og blomsterdekoratør nevnes sammen ca. 30 steder på alle 8 sider (bl.a. beskrivelsen av OFA i bunnteksten, forsidetoppen, innledningene på For lærlinger og For bedrifter, spørsmål og svar, personvernsiden). Hvert sted må vurderes: noen skal ha med hudterapi, andre gjelder bare de to fagene.
+
+**Må avklares først:**
+- Opplæringsløpet: følger hudterapi 2+2-modellen, eller trengs en egen stegmodell? Stegmodellen gjelder i dag bare frisør og blomsterdekoratør.
+- Svennebrev eller fagbrev, og hvilken prøvenemnd.
+- Om faget hører under FBIE eller et annet utdanningsprogram. Det påvirker beskrivelsen av OFA og ev. navnet «Opplæringskontor for FBIE i Agder».
+- Hvilke bedrifter som blir medlemmer, og om noe i medlemskapet er annerledes.
+
+**Må skaffes:** tekst om faget, minst ett bilde til fagseksjonen (med samtykke fra de som er avbildet), og ev. galleribilder.
+
+**Omfang:** et par arbeidsøkter når fakta, tekst og bilde er klare. Det meste av arbeidet er gjennomgangen av stedene fagene nevnes, og testing på mobil og PC.
+
 ## Avstand og størrelse – observasjoner til punkt 5
 
 - om-ofa.html: gapet mellom bildeteksten (`.photo-credit`) og den påfølgende h2 ("OFA – Opplæringskontor...") økte fra ca. 20px til 40px da sidetopp-seksjonen ble delt ut.
