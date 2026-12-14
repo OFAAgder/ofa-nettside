@@ -360,7 +360,7 @@ body:has(.fremhevet-bakgrunn) {
 }
 
 .photo-credit {
-  font-size: 0.75rem;
+  font-size: 0.875rem; /* ca. 14 px, økt fra 12 px 2026-12-14 for lesbarhet på mobil */
   font-style: italic;
   color: var(--muted-text);
   margin-top: -0.5rem;
