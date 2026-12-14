@@ -14,6 +14,7 @@ Ny oppbygging besluttet 2026-12-10 (se LANSERING.md, «Innspill underveis»):
 1. Sidetopp – underside (type 2), bygget som en egen grid-komponent (`.om-topp-grid`) for innledning og knapper:
    - H1 "Om OFA"
    - Innledning (to avsnitt, maks 70 tegn bredde), full bredde.
+   - **Sitat (type 14, 2026-12-14):** sitatet fra Eva Moi, styreleder i OFA, står i en `.sitat-gruppe` i `.om-topp-grid`. På mobil (under 820 px) ligger det etter snarveiknappene, slik at sideoppbygningen (overskrift, innledning, snarveier, innhold) holdes. Fra 820 px står innledningen og knappene til venstre (3/5 av bredden) og sitatet til høyre (2/5), slik at den tomme høyre halvdelen er tatt i bruk.
    - Snarveier (type 7, 6 knapper: Hvem møter du?, Hva gjør vi?, Vår historie, Fra hverdagen vår, Vi samarbeider med, Her finner du oss) – ligger under innledningen, egen rad, full bredde. «Fra hverdagen vår»-knappen er skjult med `hidden` til bildegalleriet har minst ett bilde, se punkt 4b under.
    - Setningen "Vi holder til i Kartheia 5..." er fjernet fra innledningen – informasjonen ligger nå som ingress til kartknappen i "Her finner du oss" nederst på siden i stedet.
    - **Skiltbildet (`images/skilt-kartheia-web.jpg`) er fjernet fra sidetoppen (2026-11-23)**, etter brukers vurdering av at bildet ikke fungerte godt nok. Sidetoppen hadde tidligere et topartsoppsett (innledning + skiltbilde side om side fra 700px), som nå er forenklet til én kolonne siden skiltbildet er borte. Bildefilene (`images/skilt-kartheia-web.jpg` og originalen `images/Skilt kartheia.jpg`) er ikke slettet, kun tatt ut av siden, i tilfelle de får en annen bruk senere.
@@ -88,7 +89,7 @@ Ligger ikke i `main` lenger – se "Aktuelt-siden" og "Lansering" for mekanikken
 5. Aktuelt-siden tas med i denne runden (se eget avsnitt).
 6. Kontrasten på `.photo-credit` rettes nå til minst 4,5:1 – utsettes ikke lenger til fargepaletten er endelig valgt.
 
-## Seksjonstyper (13 stk, hver skal kun finnes i én versjon)
+## Seksjonstyper (14 stk, hver skal kun finnes i én versjon)
 
 ### 1. Sidetopp – forside (`.hero`)
 - Brukes: index.html.
@@ -183,6 +184,15 @@ Ligger ikke i `main` lenger – se "Aktuelt-siden" og "Lansering" for mekanikken
 - **Status 2026-12-11:** ekte innhold er lagt inn på begge sidene, og `hidden` er fjernet. Fagbrev.io lenkes første gang det nevnes i hvert svar (ny fane, skjult tekst for skjermlesere), og eksterne lenker følger samme mønster.
 - **Skjult til ekte innhold finnes (regel for nye seksjoner av denne typen):** så lenge seksjonen bare har plassholdere (`[Plassholder: ...]`), har både seksjonen og snarveiknappen `hidden` i HTML-en. `hidden` fjernes når det ekte innholdet legges inn. Ikke finn på spørsmål eller svar – innholdet kommer fra Anne Lene og Tonje, og ubekreftet innhold merkes `<!-- SJEKK -->`.
 - **Lenker fra forsiden (gjennomført 2026-12-11):** «Lurer du på noe?» på forsiden lenker til begge seksjonene (se index.html, punkt 3).
+
+### 14. Sitat (`.sitat-gruppe` med `.sitat`, ny 2026-12-14)
+- **Brukes:** om-ofa.html, i sidetoppen (se side 2, punkt 1).
+- **Oppbygging:** `<div class="sitat-gruppe">` med 1–3 `<figure class="sitat">`. Hvert sitat har et dekorativt «-tegn (`<span class="sitat-tegn" aria-hidden="true">«</span>`), selve sitatet i `<blockquote><p>…</p></blockquote>` og avsenderen i `<figcaption class="sitat-avsender">` med portrett, navn (`.sitat-navn`) og rolle (`.sitat-rolle`).
+- **Flere sitater:** `.sitat-gruppe` legger sitatene side om side når det er plass (minst ca. 16rem per sitat), ellers under hverandre. Maks 3 sitater.
+- **Utseende:** grå bakgrunn (#e0dcd3, samme som `.kontaktboks--fylt`), sitatteksten i kursiv og litt større enn brødteksten, det dekorative tegnet i `--accent-dark`. Tekst i `--text` (11,3:1 mot den grå bakgrunnen).
+- **Portrett:** lite, rundt bilde (96 px) ved navnet, `<img class="sitat-portrett" src="…" alt="" width="96" height="96">`. Tom alt-tekst, fordi navnet står i teksten ved siden av. Bildet lagres som WebP (ca. 192 px, kvadratisk, uten metadata). Til bildet er på plass, vises en plassholder (`.sitat-portrett--plassholder`, skjult for skjermlesere).
+- **Tilgjengelighet:** ingen anførselstegn som bilder. Det dekorative tegnet er skjult for skjermlesere. Sitatet leses opp som sitat (`<blockquote>`), og avsenderen som bildetekst til sitatet (`<figcaption>`).
+- **Samtykke:** hvert sitat, navn og portrett skal være skriftlig godkjent av personen før publisering.
 
 ## Footer – sosiale medier (gjennomført, tekstlenker)
 
