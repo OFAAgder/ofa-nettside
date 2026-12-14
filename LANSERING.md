@@ -11,7 +11,12 @@ Dette er oppgavene som må gjøres idet nettsiden lanseres for alvor (blir synli
   - Rett plassholderteksten i aktuelt.html om Instagram-innhold til en ren lenke før fletting – den er i strid med regelen om at sosiale medier kun skal lenkes til, aldri innebygges (se CLAUDE.md).
   - **Hamburgermenyen (notert 2026-12-11):** når Aktuelt-lenken legges inn i menyen, skal grensen for hamburgermenyen (i dag 820 px, `@media (max-width: 819px)` i stilarket) heves slik at PC-menyen har minst 40 px ledig plass ved den nye grensen. Uten Aktuelt er det 79 px ledig ved 820 px, og Aktuelt tar ca. 75 px. Menyen skal testes på nytt i et ekte vindu med synlig rullefelt, på alle sider. aktuelt.html må også få knappen og skriptlinjen for menyen (se BYGGEPLAN.md «Toppmeny»). Oppdater BYGGEPLAN.md med ny grense.
   - Hvis nei: la aktuelt.html bli liggende på egen branch, og vent til neste lanseringsvurdering.
-- [ ] Gå gjennom alle `<!-- SJEKK -->`-markeringer i kodebasen og bekreft at informasjonen stemmer (telefon, org.nr., priser, frister, prosesser), eller rett den. Fjern markeringen når innholdet er bekreftet.
+- [x] Gå gjennom alle `<!-- SJEKK -->`-markeringer i kodebasen og bekreft at informasjonen stemmer (telefon, org.nr., priser, frister, prosesser), eller rett den. Fjern markeringen når innholdet er bekreftet.
+  - **Gjennomført 2026-12-14, bekreftet av Anne Lene:** alle fire merkene er fjernet.
+    - Læretid «2 år i lærebedrift» (stegmodellen på fagene-vare.html og for-laerlinger.html) stemmer for begge fagene. Innledningen sier nå «Opplæringen følger vanligvis 2+2-modellen».
+    - Søknadsfrist (for-laerlinger.html): 1. mars for de fleste, 1. februar for noen søkere.
+    - Lønn i tidslinjen «Lærekontrakt» (for-laerebedrifter.html) er skrevet om i tråd med FAQ-svaret: lønnen avtales i arbeidsavtalen og følger vanligvis tariffsatsene.
+  - Nytt faktainnhold som ikke er bekreftet, skal fortsatt merkes `<!-- SJEKK -->` (se CLAUDE.md).
 - [ ] Skriv ordentlig alt-tekst for frisørfaget- og blomsterdekoratørfaget-bildene på fagene-vare.html (står foreløpig som `[Plassholder: ...]`).
 - [ ] Legg inn bilder i galleriet «Fra hverdagen vår» på om-ofa.html (minst noen bilder, for å vise det tiltenkte resultatet). Galleriet og alle lenkene til det (fagene-vare.html, for-laerlinger.html, snarveiknappen på om-ofa.html) er bevisst skjult til da – se CLAUDE.md for fremgangsmåte og krav om samtykke.
 - [ ] Ved overgang til eget domene: avklar om nettsiden fortsatt driftes av GitHub Pages (eget domene peker dit) eller flyttes til et webhotell. Ved flytting skal avsnittet om logger i personvern.html skrives om med ny driftsleverandør, og avsnittet om overføring til USA vurderes på nytt.
