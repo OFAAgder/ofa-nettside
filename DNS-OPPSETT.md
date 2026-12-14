@@ -8,6 +8,8 @@ Verdiene under er hentet fra GitHubs dokumentasjon 2026-12-14 («Managing a cust
 
 **Rekkefølgen er viktig.** GitHub anbefaler å verifisere domenet og legge det inn i lageret *før* DNS-oppføringene som peker til GitHub legges inn. Ellers kan i verste fall andre koble egne GitHub-sider til underdomener av ofagder.no.
 
+**Gjør steg 2 og 3 samme dag, rett etter hverandre.** Så snart domenet er lagt inn i lagerets Pages-innstillinger (steg 2), sender GitHub alle som besøker den gamle adressen `ofaagder.github.io/ofa-nettside` videre til `ofagder.no`. Er DNS-oppføringene hos domene.no (steg 3) ikke på plass da, får de en feilside i stedet for nettsiden – også alle som har den gamle lenken. Velg en dag dere har tid til å følge med, og regn med at nettsiden kan være utilgjengelig i opptil noen timer mens DNS-endringene sprer seg. Steg 1 (verifiseringen) endrer ingenting på nettsiden og kan gjøres når som helst før.
+
 ## Steg 1: Verifiser domenet i GitHub-organisasjonen
 
 1. Logg inn på github.com.
@@ -26,6 +28,8 @@ Verdiene under er hentet fra GitHubs dokumentasjon 2026-12-14 («Managing a cust
 8. **TXT-oppføringen skal ligge der for alltid.** Den beviser at domenet er vårt. Ikke slett den.
 
 ## Steg 2: Legg inn domenet i lageret
+
+**Gjør steg 3 rett etter dette steget** (se advarselen øverst).
 
 1. Gå til lageret **OFAAgder/ofa-nettside** → **Settings** → **Pages** (i menyen til venstre).
 2. Under **Custom domain**: skriv `ofagder.no` og klikk **Save**.
