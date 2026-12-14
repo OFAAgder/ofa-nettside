@@ -17,7 +17,7 @@ Dette er oppgavene som må gjøres idet nettsiden lanseres for alvor (blir synli
     - Søknadsfrist (for-laerlinger.html): 1. mars for de fleste, 1. februar for noen søkere.
     - Lønn i tidslinjen «Lærekontrakt» (for-laerebedrifter.html) er skrevet om i tråd med FAQ-svaret: lønnen avtales i arbeidsavtalen og følger vanligvis tariffsatsene.
   - Nytt faktainnhold som ikke er bekreftet, skal fortsatt merkes `<!-- SJEKK -->` (se CLAUDE.md).
-- [ ] Skriv ordentlig alt-tekst for frisørfaget- og blomsterdekoratørfaget-bildene på fagene-vare.html (står foreløpig som `[Plassholder: ...]`).
+- [x] Skriv ordentlig alt-tekst for frisørfaget- og blomsterdekoratørfaget-bildene på fagene-vare.html. **Gjennomført 2026-12-14:** «Frisørlærling legger folie i håret til en kunde» og «Nærbilde av stifteteknikk på peon».
 - [ ] Legg inn bilder i galleriet «Fra hverdagen vår» på om-ofa.html (minst noen bilder, for å vise det tiltenkte resultatet). Galleriet og alle lenkene til det (fagene-vare.html, for-laerlinger.html, snarveiknappen på om-ofa.html) er bevisst skjult til da – se CLAUDE.md for fremgangsmåte og krav om samtykke.
 - [ ] Ved overgang til eget domene: avklar om nettsiden fortsatt driftes av GitHub Pages (eget domene peker dit) eller flyttes til et webhotell. Ved flytting skal avsnittet om logger i personvern.html skrives om med ny driftsleverandør, og avsnittet om overføring til USA vurderes på nytt.
 - [ ] Vurder om gjenstående punkter i BYGGEPLAN.md ("Gjenstår" og "Forslag til rekkefølge") bør fullføres før lansering, eller kan tas etterpå.
