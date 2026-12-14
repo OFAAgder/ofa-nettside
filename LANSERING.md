@@ -6,7 +6,7 @@ Dette er oppgavene som må gjøres idet nettsiden lanseres for alvor (blir synli
 
 1. **Avklar og flytt til eget domene** (se punktet om eget domene under).
    - **Domenet er kjøpt (notert 2026-12-14):** `ofagder.no`, kjøpt hos domene.no.
-   - **Drift besluttet 2026-12-14:** nettsiden blir liggende på GitHub Pages (ikke webhotell). `ofagder.no` skal pekes dit. Gjenstår: koble domenet til nettsiden.
+   - **Drift besluttet 2026-12-14:** nettsiden blir liggende på GitHub Pages (ikke webhotell). `ofagder.no` skal pekes dit. Gjenstår: koble domenet til nettsiden. **Oppskrift: se DNS-OPPSETT.md.**
 2. **Oppdater personvernsiden** med ny driftsleverandør/domene, hvis det endres.
 3. **Fjern `noindex` og oppdater `robots.txt`.** Søkemotorene skal ikke slippes inn før siden ligger på det endelige domenet.
 
