@@ -24,6 +24,7 @@
 - Sideoppbygning: hovedoverskrift, innledning, snarveiknapper (hvis siden har dem), og deretter innholdet.
 - Bildetekster (både fotokreditering og beskrivende bildetekster) bruker samme stil, `.photo-credit` i stilarket, slik at alle bildetekster på nettstedet ser like ut.
 - Knappestiler: fylte terrakottaknapper (`.btn`) brukes til snarveier internt på siden (f.eks. hopp til en seksjon). Kantknapper (`.btn-ghost`) brukes til lenker som går ut av nettstedet, for eksempel kart.
+- Unntak på mobil (under 700 px): snarveiknappene øverst på siden (`.snarveier`) vises som lyse grå knapper med mørk tekst og tydelig kant (minst 3:1 mot bakgrunnen), to i bredden. Knappeteksten skal være kort (maks ca. 20 tegn), og kan være en kortere versjon av seksjonsoverskriften. Seksjonsoverskriftene endres ikke.
 - Boksgrupper (`.card-grid`) har maks 3 kolonner på stor skjerm.
 - Unntak fra knappestilene: lenkene til sosiale medier i bunnteksten (Facebook, Instagram) er vanlige tekstlenker i Kontakt-spalten, i samme stil som de andre lenkene der – ingen knapperamme eller ikoner.
 

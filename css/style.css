@@ -629,6 +629,36 @@ main figure {
   margin-top: 1.5rem;
 }
 
+/* Mobil: lyse snarveiknapper, to i bredden (besluttet 2026-12-14, se
+   BYGGEPLAN.md type 7 og knappereglen i CLAUDE.md). Kanten i --muted-text
+   gir ca. 5,3:1 mot sidebakgrunnen, så knappene tydelig ser ut som knapper. */
+@media (max-width: 699px) {
+  .snarveier {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+  }
+
+  .snarveier .btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0.5rem 0.6rem;
+    background-color: #e0dcd3;
+    color: var(--text);
+    border: 1px solid var(--muted-text);
+    font-size: 0.9rem;
+    line-height: 1.3;
+    text-align: center;
+  }
+
+  .snarveier .btn:hover {
+    background-color: #d3cdc2;
+    color: var(--text);
+  }
+}
+
 .tidslinje {
   list-style: none;
   counter-reset: tidslinje-steg;
