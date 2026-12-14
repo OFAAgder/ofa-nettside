@@ -540,7 +540,9 @@ main figure {
 
 /* Spørsmål og svar (seksjonstype 13, se BYGGEPLAN.md). Ren HTML med
    <details>/<summary>, ingen JavaScript og ingen animasjon. */
-.sporsmal-undertittel {
+/* Undertittel rett under en h2 (spørsmål og svar, stegmodellen på fagene-vare.html). */
+.sporsmal-undertittel,
+.stegmodell-undertittel {
   margin: -0.5rem 0 1.25rem;
   color: var(--muted-text);
 }
