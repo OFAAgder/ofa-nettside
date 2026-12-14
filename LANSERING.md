@@ -41,9 +41,9 @@ Designgjennomgang gjort 2026-12-02 (i Claude Design) på versjonen som ble sendt
 
 **Tekst som ikke henger helt sammen (oppdaget under gjennomgangen):**
 
-- [ ] for-laerebedrifter.html: snarveiknappen og overskriften heter fortsatt «Opplæringsløp for voksne», mens for-laerlinger.html nå sier «Andre veier til fagbrev». Vurder samme ordlyd.
-- [ ] fagene-vare.html: teksten under stegmodellen sier «Har du tatt andre fag på videregående og/eller er voksen?» – samme tema som endringene på For lærling.
-- [ ] personvern.html: e-postadressen i teksten er ikke en lenke, slik den er ellers på nettstedet.
+- [x] **Gjennomført 2026-12-14:** heter nå «Andre veier til fag- og svennebrev» (snarvei: «Andre veier til fagbrev»), og punktet «Andre veier til fag/svennebrev» i listen heter «Lærlinger som ikke kommer rett fra Vg2?». for-laerebedrifter.html: snarveiknappen og overskriften het «Opplæringsløp for voksne», mens for-laerlinger.html nå sier «Andre veier til fagbrev». Vurder samme ordlyd.
+- [x] **Gjennomført 2026-12-14:** endret til «Valgte du en annen vei på videregående, eller har du jobbet med noe annet? Du kan fortsatt bli frisør eller blomsterdekoratør.» fagene-vare.html: teksten under stegmodellen sa «Har du tatt andre fag på videregående og/eller er voksen?» – samme tema som endringene på For lærling.
+- [x] **Gjennomført 2026-12-14:** begge e-postadressene i teksten og telefonnummeret er nå lenker. personvern.html: e-postadressen i teksten var ikke en lenke, slik den er ellers på nettstedet.
 
 ### Innspill underveis
 
