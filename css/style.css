@@ -346,10 +346,6 @@ body:has(.fremhevet-bakgrunn) {
   margin-bottom: 0.4rem;
 }
 
-.contact-card {
-  text-align: center;
-}
-
 .contact-photo {
   width: 160px;
   height: 160px;
