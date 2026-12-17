@@ -4,7 +4,7 @@ Besluttet 2026-12-14: nettsiden blir liggende på GitHub Pages, og domenet `ofag
 
 Verdiene under er hentet fra GitHubs dokumentasjon 2026-12-14 («Managing a custom domain for your GitHub Pages site» og «Verifying your custom domain for GitHub Pages» på docs.github.com). Sjekk dem raskt der før dere legger dem inn, i tilfelle GitHub har endret noe.
 
-**Hvem gjør hva:** stegene krever innlogging hos GitHub (som eier av organisasjonen OFAAgder) og hos domene.no, så de må gjøres av Anne Lene eller Tonje. Claude kan sjekke underveis om oppføringene er riktige og om nettsiden svarer.
+**Hvem gjør hva:** stegene krever innlogging hos GitHub (som eier av den personlige kontoen OFAAgder) og hos domene.no, så de må gjøres av Anne Lene eller Tonje. Claude kan sjekke underveis om oppføringene er riktige og om nettsiden svarer.
 
 **Rekkefølgen er viktig.** GitHub anbefaler å verifisere domenet og legge det inn i lageret *før* DNS-oppføringene som peker til GitHub legges inn. Ellers kan i verste fall andre koble egne GitHub-sider til underdomener av ofagder.no.
 
@@ -32,8 +32,8 @@ OFA bruker ikke e-post på `ofagder.no` i dag (e-posten går på frisor-agder.no
 
 ## Steg 1: Verifiser domenet i GitHub-organisasjonen
 
-1. Logg inn på github.com.
-2. Klikk på profilbildet øverst til høyre → **Organizations** → **OFAAgder** → **Settings** (ligger fanen skjult, finnes den under «…»).
+1. Logg inn på github.com som OFAAgder (personlig konto, ikke organisasjon).
+2. Klikk på profilbildet øverst til høyre → **Settings**.
 3. I menyen til venstre, under «Code, planning, and automation»: velg **Pages**.
 4. Klikk **Add a domain**, skriv `ofagder.no` og klikk **Add domain**.
 5. GitHub viser nå en **TXT-oppføring** med et navn og en verdi. La siden stå åpen.
