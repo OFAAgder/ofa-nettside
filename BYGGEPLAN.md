@@ -306,6 +306,31 @@ Full gjennomgang av alle farge-/bakgrunnskombinasjoner i style.css (regnet ut WC
 - **Versjonsmerke på stilark og skript (regel, 2026-12-10):** alle sider laster `css/style.css`, `js/meny.js`, `js/galleri.js` og `images/galleri/galleri-data.js` med `?v=ÅÅÅÅ-MM-DD`. GitHub Pages lar nettlesere bruke lagrede filer i opptil 10 minutter, så uten merket kan en besøkende få ny side med gammelt stilark (sett 2026-12-10: menyknappen vistes som en grå standardknapp). **Når en av disse filene endres, oppdateres merket til dagens dato på alle 8 sider i samme commit.** Endres en fil flere ganger samme dag, legges en bokstav til (f.eks. `2026-12-10b`). Gjelder også aktuelt.html når den flettes inn.
 - **Ved overgang til eget domene:** avklar om nettsiden fortsatt driftes av GitHub Pages (eget domene peker dit) eller flyttes til et webhotell. Ved flytting skal avsnittet om logger i personvern.html skrives om med ny driftsleverandør, og avsnittet om overføring til USA vurderes på nytt.
 
+## Forhåndsvisning ved deling (besluttet 2026-12-17)
+
+Når en lenke til nettsiden deles på Facebook, i Messenger, WhatsApp, SMS o.l., skal det vises en ryddig forhåndsvisning med tittel, beskrivelse og bilde. Gjelder også søkeresultater (beskrivelsen).
+
+- **Felt i `<head>`, rett etter `<title>`, på alle sider unntatt 404.html:** `<meta name="description">` og `og:type` (`website`), `og:site_name` («Opplæringskontor for FBIE i Agder»), `og:locale` (`nb_NO`), `og:title`, `og:description`, `og:url`, `og:image`, `og:image:type` (`image/jpeg`), `og:image:width` (`1200`), `og:image:height` (`630`) og `og:image:alt`. `description` og `og:description` har samme tekst. Ren tekst – ingen skript, sporing eller tredjepartsinnhold.
+- **Fulle adresser:** `og:url` og `og:image` bruker `https://ofagder.no/...` (forsiden: `https://ofagder.no/`). Feltene virker derfor først når domenet er koblet til.
+- **Tittel og beskrivelse per side** (fanetitlene i `<title>` endres ikke; nettstedets navn vises separat og gjentas ikke i titlene):
+
+| Side | og:title | Beskrivelse |
+|---|---|---|
+| index.html | Opplæringskontor for FBIE i Agder (OFA) | Vi følger opp lærlinger og lærebedrifter i frisør- og blomsterdekoratørfaget i hele Agder – fra læreplass til fag- og svennebrev. |
+| om-ofa.html | Om OFA | Hvem vi er, hva vi gjør, og hvordan vi følger lærlingene tett gjennom hele læretiden. |
+| fagene-vare.html | Fagene våre | Les om frisørfaget og blomsterdekoratørfaget, salgsfaget som fagbrev nr. 2, og veien til fag- og svennebrev. |
+| for-laerebedrifter.html | For bedrifter | En lærling er en investering i fremtidige fagarbeidere. Slik blir dere lærebedrift, og dette får dere som medlem i OFA. |
+| for-laerlinger.html | For lærlinger | Slik blir du lærling, dette får du hos oss, og svar på vanlige spørsmål om teori og fag- og svenneprøven. |
+| kontakt.html | Kontakt OFA | Ring eller send e-post til Anne Lene eller Tonje. Vi holder til i Kartheia 5 i Kristiansand. |
+| personvern.html | Personvern | Slik behandler OFA personopplysninger når du bruker nettsiden eller kontakter oss. |
+| aktuelt.html | Aktuelt | Nyheter og oppdateringer fra OFA. |
+
+  - «Fagene våre»: OFA skal ikke fremstå som opplæringskontor for salgsfaget – salgsfaget omtales som fagbrev nr. 2.
+- **Delingsbilde:** ett felles bilde for alle sider, `images/deling/deling-2026.jpg`, laget av det opprinnelige ansattbildet av Anne Lene og Tonje (ikke julevarianten), beskåret til 1200 × 630 px slik at ansiktene er med. JPG uten metadata, under 300 kB (slik at forhåndsvisningen også vises i WhatsApp). `og:image:alt`: «Anne Lene og Tonje i OFA» (samme alt-tekst som bildet på om-ofa.html). Avtalen med fotografen dekker denne bruken (bekreftet av Anne Lene og Tonje 2026-12-17).
+- **Nytt delingsbilde = nytt filnavn** (f.eks. `deling-2027.jpg`), fordi Facebook lagrer bilder etter adressen. Se CLAUDE.md.
+- **Publisering:** feltene og bildet ligger på en egen branch, `deling`, slik at de ikke blir med i vanlige pusher før lansering. Branchen flettes inn i `main` i samme push som `noindex` fjernes (steg 3 i LANSERING.md). aktuelt.html får sine felt når både `aktuelt` og `deling` er flettet inn.
+- **Ikke nå:** egne sider per Aktuelt-sak. Enkeltsaker deles foreløpig ved å laste opp bildet direkte i Facebook-innlegget, med lenke til nettsiden.
+
 ## Mulig fremtidig utvidelse: hudterapifaget (notert 2026-12-14)
 
 OFA kan på sikt bli opplæringskontor også for hudterapifaget. Ikke besluttet, og ingenting skal gjøres før det blir aktuelt. Dette er en strukturendring: BYGGEPLAN.md oppdateres først, og begge (Anne Lene og Tonje) må godkjenne før push.

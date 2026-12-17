@@ -15,7 +15,9 @@
 - Sosiale medier: kun lenker, aldri innebygd innhold. Ikoner lagres lokalt.
 - Plassholdertekst skrives alltid [Plassholder: ...].
 - Alt faktainnhold som ikke er bekreftet (telefon, org.nr., priser, frister, prosesser) markeres med <!-- SJEKK -->.
-- Bilder lagres som WebP. Unntak: favicon-ene og `apple-touch-icon.png` skal være PNG.
+- Bilder lagres som WebP. Unntak: favicon-ene og `apple-touch-icon.png` skal være PNG, og delingsbilder for forhåndsvisning (`images/deling/`) skal være JPG, uten metadata og under 300 kB.
+- Nye sider skal ha beskrivelse (`<meta name="description">`) og felt for forhåndsvisning ved deling (`og:`-feltene), se «Forhåndsvisning ved deling» i BYGGEPLAN.md.
+- Et nytt delingsbilde skal alltid få nytt filnavn (f.eks. `deling-2027.jpg`), fordi Facebook lagrer bilder etter adressen.
 
 ## Språk og begreper
 
