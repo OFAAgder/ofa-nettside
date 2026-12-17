@@ -331,6 +331,13 @@ Når en lenke til nettsiden deles på Facebook, i Messenger, WhatsApp, SMS o.l.,
 - **Publisering:** feltene og bildet ligger på en egen branch, `deling`, slik at de ikke blir med i vanlige pusher før lansering. Branchen flettes inn i `main` i samme push som `noindex` fjernes (steg 3 i LANSERING.md). aktuelt.html får sine felt når både `aktuelt` og `deling` er flettet inn.
 - **Ikke nå:** egne sider per Aktuelt-sak. Enkeltsaker deles foreløpig ved å laste opp bildet direkte i Facebook-innlegget, med lenke til nettsiden.
 
+## Interne dokumenter publiseres ikke (besluttet 2026-12-17)
+
+- GitHub Pages publiserte alle `.md`-filer i lageret, både som `.md` og som egne `.html`-sider (f.eks. `BYGGEPLAN.html`). Funnet 2026-12-17.
+- Løsning: `_config.yml` i roten med `exclude` for `*.md` og de konkrete dokumentene (BYGGEPLAN, CLAUDE, LANSERING, DNS-OPPSETT, SAMARBEIDSRUTINE, PROSJEKTBRIEF). Godkjent av Anne Lene og Tonje 2026-12-17.
+- Dokumentene ligger fortsatt i det offentlige lageret på github.com. Regelen om at ingenting privat skal ligge i lageret gjelder derfor fullt ut.
+- Nye interne dokumenter skal være `.md`-filer, slik at de dekkes automatisk. Legg dem gjerne også inn med navn i `_config.yml`.
+
 ## Mulig fremtidig utvidelse: hudterapifaget (notert 2026-12-14)
 
 OFA kan på sikt bli opplæringskontor også for hudterapifaget. Ikke besluttet, og ingenting skal gjøres før det blir aktuelt. Dette er en strukturendring: BYGGEPLAN.md oppdateres først, og begge (Anne Lene og Tonje) må godkjenne før push.
