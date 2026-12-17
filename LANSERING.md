@@ -7,7 +7,9 @@ Dette er oppgavene som må gjøres idet nettsiden lanseres for alvor (blir synli
 1. **Avklar og flytt til eget domene** (se punktet om eget domene under).
    - **Domenet er kjøpt (notert 2026-12-14):** `ofagder.no`, kjøpt hos domene.no.
    - **Drift besluttet 2026-12-14:** nettsiden blir liggende på GitHub Pages (ikke webhotell). `ofagder.no` skal pekes dit. Gjenstår: koble domenet til nettsiden. **Oppskrift: se DNS-OPPSETT.md.**
+   - **Tidspunkt (notert 2026-12-17):** DNS-endringen (steg 2 og 3 i DNS-OPPSETT.md) gjøres **dagen før lansering**, fordi både DNS og HTTPS kan ta opptil 24 timer. Ta skjermbilde av DNS-oppsettet først (steg 0).
 2. **Oppdater personvernsiden** med ny driftsleverandør/domene, hvis det endres.
+   - **Sjekket 2026-12-17:** siden sier allerede at GitHub drifter nettsiden og logger IP-adressen til alle besøkende. Den nevner ikke at GitHub eies av Microsoft. Forslag til ny første setning i avsnittet om logger: «Nettsiden driftes av det amerikanske selskapet GitHub, Inc., som eies av Microsoft, gjennom tjenesten GitHub Pages.» Endringen gjelder personvern, så begge må godkjenne før push. Oppdater også «Sist oppdatert».
 3. **Fjern `noindex` og oppdater `robots.txt`.** Søkemotorene skal ikke slippes inn før siden ligger på det endelige domenet.
 
 **Testen med referansegruppen er gjennomført** (2026-12-02–10), og resultatene er tatt hensyn til i endringene som er gjort etter testen.
@@ -23,6 +25,25 @@ Dette er oppgavene som må gjøres idet nettsiden lanseres for alvor (blir synli
   - **Publiseres Aktuelt før domenet er klart:** feltene legges inn i lanseringspushen (steg 3), sammen med fjerningen av `noindex` og flettingen av `deling`.
   - **Publiseres Aktuelt etter lansering:** feltene legges inn i samme push som `aktuelt` flettes inn.
 - [ ] **Steg 3, etter push:** test forhåndsvisningen med Facebook Sharing Debugger (developers.facebook.com/tools/debug, krever Facebook-innlogging) for minst forsiden, Om OFA og For lærlinger. Trykk «Scrape Again» hvis Facebook viser en gammel versjon. Sjekk også en delt lenke i Messenger eller WhatsApp.
+- [ ] **Etter lansering: registrer `ofagder.no` i Google Search Console** (search.google.com/search-console). Da kan dere se om Google har funnet sidene, hvilke søk som gir treff, og få varsel om feil.
+  - **Anbefalt verifisering: «Domene»-egenskap med en TXT-oppføring hos domene.no.** Den dekker alle varianter av adressen på én gang (http, https og www), og krever ingen endring i nettsiden: ingen kode fra Google i sidene og ingen ekstra fil i det offentlige lageret. TXT-oppføringen skal stå permanent, på samme måte som GitHub-oppføringen. Ikke slett den eller GitHub-oppføringen.
+  - Bruk en Google-konto som tilhører OFA, ikke en privat konto, slik at begge kan få tilgang.
+  - Search Console legger ikke inn sporing på nettsiden, så personvernsiden trenger ikke endres.
+  - Nettsiden har ingen `sitemap.xml`. Google finner sidene likevel via lenkene, så det trengs ikke nå.
+- [ ] **Den gamle adressen frisor-agder.no (beskrevet 2026-12-17, ikke besluttet).**
+  - **I dag:** domenet har ingen nettside. Adressen peker til en server som ikke svarer, så besøkende får en feilmelding. Domenet brukes til e-post (`post@frisor-agder.no` via Microsoft 365), og DNS styres et annet sted enn domene.no.
+  - **Viktig uansett valg:** domenet må beholdes og fornyes så lenge e-posten bruker det, og e-postoppføringene (MX) må ikke røres.
+  - **Det går ikke** å koble frisor-agder.no direkte til GitHub Pages i tillegg, fordi en GitHub Pages-side bare kan ha ett eget domene.
+  - **Valg A – videresending (anbefalt):** be den som styrer DNS for frisor-agder.no sette opp en fast videresending (301) av `frisor-agder.no` og `www.frisor-agder.no` til `https://ofagder.no`. Alle gamle adresser havner da på forsiden. Sjekk at videresendingen også virker for `https://`, ellers får besøkende en sikkerhetsadvarsel. Mange enkle videresendinger hos domeneleverandører virker bare for `http://`.
+  - **Valg B – la det være som i dag:** minst arbeid, men gamle lenker (i signaturer, på andre nettsider og i søk) gir fortsatt feilmelding.
+  - **Senere, eget spørsmål:** om e-posten skal flyttes til `@ofagder.no`. Det gjelder ikke lanseringen, men vil kreve endring av e-postadressen på alle sidene og i personvernsiden.
+- [ ] **Etter lansering: oppdater adressen til `https://ofagder.no` disse stedene** (Anne Lene og Tonje):
+  - [ ] Facebook: nettsted under «Om»
+  - [ ] Instagram: lenken i profilen
+  - [ ] E-postsignaturer (begge, også på mobil)
+  - [ ] Word-malen (brevmalen)
+  - [ ] Google-bedriftsprofil, hvis OFA har en
+  - Andre steder å vurdere: Enhetsregisteret (hjemmeside-feltet) <!-- SJEKK -->, profilen i Fagbrev.io, Agder fylkeskommunes oversikt over opplæringskontor, oppføringer i 1881/Gule sider, brosjyrer og presentasjoner.
 - [ ] **Hindrer ikke lansering.** Sjekk `aktuelt`-branchen: er lanseringsbetingelsen oppfylt (**minst én ekte sak**, endret fra to saker 2026-12-17)?
   - **Forberedt 2026-12-17 på branchen:** nytt oppsett (én seksjon per sak, nyeste øverst, valgfritt bilde i tekstbredde, «Følg oss» med vanlige lenker), Aktuelt i menyen og bunnteksten på alle sider, og menygrensen hevet fra 820 til 880 px. Se BYGGEPLAN.md «Aktuelt-siden» og «Toppmeny».
   - **Første sak lagt inn 2026-12-17:** fotokonkurransen «Under havet», med bilde, alt-tekst og bildetekst. Gjenstår: sett inn publiseringsdatoen (i dag plassholder).
