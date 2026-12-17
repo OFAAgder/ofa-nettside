@@ -21,6 +21,7 @@ Dette er oppgavene som må gjøres idet nettsiden lanseres for alvor (blir synli
 - [ ] **Hindrer ikke lansering.** Sjekk `aktuelt`-branchen: er lanseringsbetingelsen oppfylt (**minst én ekte sak**, endret fra to saker 2026-12-17)?
   - **Forberedt 2026-12-17 på branchen:** nytt oppsett (én seksjon per sak, nyeste øverst, valgfritt bilde i tekstbredde, «Følg oss» med vanlige lenker), Aktuelt i menyen og bunnteksten på alle sider, og menygrensen hevet fra 820 til 880 px. Se BYGGEPLAN.md «Aktuelt-siden» og «Toppmeny».
   - **Første sak lagt inn 2026-12-17:** fotokonkurransen «Under havet», med bilde, alt-tekst og bildetekst. Gjenstår: sett inn publiseringsdatoen (i dag plassholder).
+  - **Andre sak lagt inn 2026-12-17:** «God jul fra OFA», med bilde, alt-tekst og bildetekst, øverst på siden. Gjenstår: publiseringsdato. Rekkefølgen (nyeste øverst) må sjekkes når datoene er bestemt.
   - Hvis ja: flett `aktuelt`-branchen inn i `main`. Test menyen på nytt i et ekte vindu med synlig rullefelt, på alle sider, før push. Begge (Anne Lene og Tonje) må godkjenne, siden det er en ny side.
   - Hvis nei: la aktuelt.html bli liggende på egen branch, og vent til neste lanseringsvurdering.
 - [x] Gå gjennom alle `<!-- SJEKK -->`-markeringer i kodebasen og bekreft at informasjonen stemmer (telefon, org.nr., priser, frister, prosesser), eller rett den. Fjern markeringen når innholdet er bekreftet.
