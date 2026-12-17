@@ -10,6 +10,8 @@ Dette er oppgavene som må gjøres idet nettsiden lanseres for alvor (blir synli
    - **Tidspunkt (notert 2026-12-17):** DNS-endringen (steg 2 og 3 i DNS-OPPSETT.md) gjøres **dagen før lansering**, fordi både DNS og HTTPS kan ta opptil 24 timer. Ta skjermbilde av DNS-oppsettet først (steg 0).
 2. **Oppdater personvernsiden** med ny driftsleverandør/domene, hvis det endres.
    - **Sjekket 2026-12-17:** siden sier allerede at GitHub drifter nettsiden og logger IP-adressen til alle besøkende. Den nevner ikke at GitHub eies av Microsoft. Forslag til ny første setning i avsnittet om logger: «Nettsiden driftes av det amerikanske selskapet GitHub, Inc., som eies av Microsoft, gjennom tjenesten GitHub Pages.» Endringen gjelder personvern, så begge må godkjenne før push. Oppdater også «Sist oppdatert».
+   - **Overføring til USA (sjekket 2026-12-17):** GitHubs personvernerklæring (gjeldende fra 27.04.2026) sier at GitHub vanligvis bruker EU-kommisjonens standard personvernbestemmelser (2021/914), og at GitHub i tillegg er sertifisert under EU–USA Data Privacy Framework. Den offisielle deltakerlisten (dataprivacyframework.gov/list) viser «GitHub», San Francisco, som aktiv deltaker i EU–USA-rammeverket, med neste fornyelse 03.08.2027.
+   - **Sjekk hvert år etter august** at GitHub fortsatt står som aktiv i listen. Står GitHub ikke der lenger, må setningen om rammeverket på personvernsiden endres.
 3. **Fjern `noindex` og oppdater `robots.txt`.** Søkemotorene skal ikke slippes inn før siden ligger på det endelige domenet.
 
 **Testen med referansegruppen er gjennomført** (2026-12-02–10), og resultatene er tatt hensyn til i endringene som er gjort etter testen.
@@ -30,13 +32,12 @@ Dette er oppgavene som må gjøres idet nettsiden lanseres for alvor (blir synli
   - Bruk en Google-konto som tilhører OFA, ikke en privat konto, slik at begge kan få tilgang.
   - Search Console legger ikke inn sporing på nettsiden, så personvernsiden trenger ikke endres.
   - Nettsiden har ingen `sitemap.xml`. Google finner sidene likevel via lenkene, så det trengs ikke nå.
-- [ ] **Den gamle adressen frisor-agder.no (beskrevet 2026-12-17, ikke besluttet).**
+- [x] **Den gamle adressen frisor-agder.no – besluttet 2026-12-17: valg B foreløpig. Hindrer ikke lansering.** Domenet og e-posten forblir som i dag. Videresending vurderes etter lansering.
   - **I dag:** domenet har ingen nettside. Adressen peker til en server som ikke svarer, så besøkende får en feilmelding. Domenet brukes til e-post (`post@frisor-agder.no` via Microsoft 365), og DNS styres et annet sted enn domene.no.
-  - **Viktig uansett valg:** domenet må beholdes og fornyes så lenge e-posten bruker det, og e-postoppføringene (MX) må ikke røres.
+  - **Viktig:** domenet må beholdes og fornyes så lenge e-posten bruker det, og e-postoppføringene (MX) må ikke røres.
   - **Det går ikke** å koble frisor-agder.no direkte til GitHub Pages i tillegg, fordi en GitHub Pages-side bare kan ha ett eget domene.
-  - **Valg A – videresending (anbefalt):** be den som styrer DNS for frisor-agder.no sette opp en fast videresending (301) av `frisor-agder.no` og `www.frisor-agder.no` til `https://ofagder.no`. Alle gamle adresser havner da på forsiden. Sjekk at videresendingen også virker for `https://`, ellers får besøkende en sikkerhetsadvarsel. Mange enkle videresendinger hos domeneleverandører virker bare for `http://`.
-  - **Valg B – la det være som i dag:** minst arbeid, men gamle lenker (i signaturer, på andre nettsider og i søk) gir fortsatt feilmelding.
-  - **Senere, eget spørsmål:** om e-posten skal flyttes til `@ofagder.no`. Det gjelder ikke lanseringen, men vil kreve endring av e-postadressen på alle sidene og i personvernsiden.
+  - **Til vurdering etter lansering – videresending:** be den som styrer DNS for frisor-agder.no sette opp en fast videresending (301) av `frisor-agder.no` og `www.frisor-agder.no` til `https://ofagder.no`. Sjekk at den også virker for `https://`, ellers får besøkende en sikkerhetsadvarsel. Mange enkle videresendinger hos domeneleverandører virker bare for `http://`.
+  - **Senere, eget spørsmål:** om e-posten skal flyttes til `@ofagder.no`. Det vil kreve endring av e-postadressen på alle sidene og i personvernsiden.
 - [ ] **Etter lansering: oppdater adressen til `https://ofagder.no` disse stedene** (Anne Lene og Tonje):
   - [ ] Facebook: nettsted under «Om»
   - [ ] Instagram: lenken i profilen
