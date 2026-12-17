@@ -542,6 +542,12 @@ main figure {
   margin: 0 0 1rem;
 }
 
+/* Bildeteksten under bildet er like bred som bildet. Bildeteksten har mindre
+   skrift (0,875rem), så 80ch her tilsvarer 70ch i brødteksten. */
+.nyhet-bilde + .photo-credit {
+  max-width: 80ch;
+}
+
 .sporsmal-liste {
   max-width: 70ch;
   border-bottom: 1px solid #e0dcd3;
