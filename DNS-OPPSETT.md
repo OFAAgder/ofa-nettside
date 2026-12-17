@@ -30,7 +30,7 @@ Verdiene under er hentet fra GitHubs dokumentasjon 2026-12-14 («Managing a cust
 
 OFA bruker ikke e-post på `ofagder.no` i dag (e-posten går på frisor-agder.no). MX- og TXT-oppføringene for e-post kan likevel bli stående. De påvirker ikke nettsiden.
 
-## Steg 1: Verifiser domenet i GitHub-organisasjonen
+## Steg 1: Verifiser domenet hos GitHub
 
 1. Logg inn på github.com som OFAAgder (personlig konto, ikke organisasjon).
 2. Klikk på profilbildet øverst til høyre → **Settings**.
