@@ -17,6 +17,11 @@
 - Alt faktainnhold som ikke er bekreftet (telefon, org.nr., priser, frister, prosesser) markeres med <!-- SJEKK -->.
 - Bilder lagres som WebP. Unntak: favicon-ene og `apple-touch-icon.png` skal være PNG.
 
+## Språk og begreper
+
+- Skriv alltid «verdiskaping», aldri «verdiskapning».
+- «Verdiskaping» brukes alltid sammen med «opplæring» (f.eks. «opplæring og verdiskaping»), slik at det ikke kan leses som at lærlingen er billig arbeidskraft.
+
 ## Design
 
 - Brødtekst (avsnitt og lister) har maks bredde ca. 70 tegn. Bilder, bildetekster, knapperader, bokser og tidslinjer kan gå over hele innholdsbredden.
