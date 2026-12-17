@@ -159,7 +159,7 @@ nav a.active {
   display: none;
 }
 
-@media (max-width: 819px) {
+@media (max-width: 879px) {
   .js .meny-knapp {
     display: inline-flex;
     align-items: center;
@@ -261,7 +261,7 @@ nav a.active {
 }
 
 /* Windows høykontrastmodus: sørg for at strekene i ikonet synes. */
-@media (max-width: 819px) and (forced-colors: active) {
+@media (max-width: 879px) and (forced-colors: active) {
   .meny-ikon,
   .meny-ikon::before,
   .meny-ikon::after {
@@ -523,11 +523,23 @@ main figure {
 
 /* Spørsmål og svar (seksjonstype 13, se BYGGEPLAN.md). Ren HTML med
    <details>/<summary>, ingen JavaScript og ingen animasjon. */
-/* Undertittel rett under en h2 (spørsmål og svar, stegmodellen på fagene-vare.html). */
+/* Undertittel rett under en h2 (spørsmål og svar, stegmodellen på fagene-vare.html,
+   datoen på en sak på aktuelt.html). */
 .sporsmal-undertittel,
-.stegmodell-undertittel {
+.stegmodell-undertittel,
+.nyhet-dato {
   margin: -0.5rem 0 1.25rem;
   color: var(--muted-text);
+}
+
+/* Bilde i en sak på aktuelt.html: like bredt som teksten, også på PC. */
+.nyhet-bilde {
+  display: block;
+  width: 100%;
+  max-width: 70ch;
+  height: auto;
+  border-radius: 8px;
+  margin: 0 0 1rem;
 }
 
 .sporsmal-liste {
