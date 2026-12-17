@@ -18,10 +18,10 @@ Dette er oppgavene som må gjøres idet nettsiden lanseres for alvor (blir synli
   - Gjelder de 7 innholdssidene (index.html, om-ofa.html, fagene-vare.html, for-laerebedrifter.html, for-laerlinger.html, kontakt.html, personvern.html) – og aktuelt.html når den er flettet inn igjen, se under.
   - **Unntak:** `404.html` skal beholde `noindex, nofollow` for alltid. Det er vanlig praksis for feilsider, og hindrer at feilsiden selv dukker opp som treff i søk.
 - [ ] **Steg 3:** oppdater eller fjern `robots.txt` (ligger i prosjektroten og disallower i dag alt med `Disallow: /`).
-- [ ] **Hindrer ikke lansering.** Sjekk `aktuelt`-branchen: er lanseringsbetingelsen oppfylt (minst to ekte, publiserte saker)?
-  - Hvis ja: flett `aktuelt`-branchen inn i `main`, og legg tilbake menylenkene (header-nav og footer-sidelenker) til Aktuelt på alle 8 sider, i samme push.
-  - Rett plassholderteksten i aktuelt.html om Instagram-innhold til en ren lenke før fletting – den er i strid med regelen om at sosiale medier kun skal lenkes til, aldri innebygges (se CLAUDE.md).
-  - **Hamburgermenyen (notert 2026-12-11):** når Aktuelt-lenken legges inn i menyen, skal grensen for hamburgermenyen (i dag 820 px, `@media (max-width: 819px)` i stilarket) heves slik at PC-menyen har minst 40 px ledig plass ved den nye grensen. Uten Aktuelt er det 79 px ledig ved 820 px, og Aktuelt tar ca. 75 px. Menyen skal testes på nytt i et ekte vindu med synlig rullefelt, på alle sider. aktuelt.html må også få knappen og skriptlinjen for menyen (se BYGGEPLAN.md «Toppmeny»). Oppdater BYGGEPLAN.md med ny grense.
+- [ ] **Hindrer ikke lansering.** Sjekk `aktuelt`-branchen: er lanseringsbetingelsen oppfylt (**minst én ekte sak**, endret fra to saker 2026-12-17)?
+  - **Forberedt 2026-12-17 på branchen:** nytt oppsett (én seksjon per sak, nyeste øverst, valgfritt bilde i tekstbredde, «Følg oss» med vanlige lenker), Aktuelt i menyen og bunnteksten på alle sider, og menygrensen hevet fra 820 til 880 px. Se BYGGEPLAN.md «Aktuelt-siden» og «Toppmeny».
+  - Gjenstår: skriv inn saken (overskrift, dato, tekst, eventuelt bilde med alt-tekst og samtykke fra alle som er avbildet) i stedet for plassholderne.
+  - Hvis ja: flett `aktuelt`-branchen inn i `main`. Test menyen på nytt i et ekte vindu med synlig rullefelt, på alle sider, før push. Begge (Anne Lene og Tonje) må godkjenne, siden det er en ny side.
   - Hvis nei: la aktuelt.html bli liggende på egen branch, og vent til neste lanseringsvurdering.
 - [x] Gå gjennom alle `<!-- SJEKK -->`-markeringer i kodebasen og bekreft at informasjonen stemmer (telefon, org.nr., priser, frister, prosesser), eller rett den. Fjern markeringen når innholdet er bekreftet.
   - **Gjennomført 2026-12-14, bekreftet av Anne Lene:** alle fire merkene er fjernet.

@@ -55,11 +55,12 @@ Ny oppbygging besluttet 2026-12-10 (se LANSERING.md, «Innspill underveis»):
 6. "Kontakt oss" (`id="kontakt-oss"`) – Tekstkort (type 4, kontaktpersoner) + Kontaktboks (type 9)
 7. Avsluttende kryss-lenke (til for-laerebedrifter.html) – Tekstseksjon (type 10). **Fra 2026-12-01:** en ren tekstlenke «Se hvordan lærlinghverdagen ser ut» til `om-ofa.html#fra-hverdagen-var` ligger i samme seksjon, rett over kryss-lenken til for-laerebedrifter.html. Skjult (`hidden`, klassen `galleri-lenke`) til galleriet har minst ett bilde.
 
-### 6. aktuelt.html (flyttet til egen branch, ikke i main)
-Ligger ikke i `main` lenger – se "Aktuelt-siden" og "Lansering" for mekanikken. Strukturen i seg selv er uendret og ligger slik på branchen `aktuelt`:
-1. H1 + intro – Sidetopp – underside (type 2)
-2. "Siste nytt" – Tekstkort (type 4)
-3. Instagram-avsnitt – Tekstseksjon (type 10) — se merknad under "Aktuelt-siden": teksten er i strid med den nye regelen om sosiale medier.
+### 6. aktuelt.html (på egen branch `aktuelt`, ikke i main)
+Ligger ikke i `main` – se "Aktuelt-siden" og "Lansering" for mekanikken. **Nytt oppsett (besluttet 2026-12-17)**, bygget på nytt fra dagens sider på branchen `aktuelt`:
+1. H1 "Aktuelt" + intro – Sidetopp – underside (type 2)
+2. Én Tekstseksjon (type 10) per sak, nyeste øverst. Rekkefølge i hver sak: H2 (overskriften på saken) → dato (`<p class="nyhet-dato">` med `<time datetime="ÅÅÅÅ-MM-DD">`, samme dempede stil som undertitlene på stegmodellen og i spørsmål og svar) → bilde (valgfritt, `.nyhet-bilde`, begrenset til tekstbredde ca. 70 tegn, også på PC) → bildetekst/fotograf (valgfritt, `.photo-credit`) → selve saken, ett eller flere avsnitt. Hele saken står på siden – ingen egen side per sak.
+3. "Følg oss" – Tekstseksjon (type 10): vanlige tekstlenker til Facebook og Instagram (åpnes i ny fane), samme lenker som i bunnteksten. Erstatter den gamle Instagram-plassholderen.
+- Tidligere oppsett ("Siste nytt" med to tekstkort, type 4) er erstattet fordi én sak i en boks så tom og liten ut.
 
 ### 7. kontakt.html
 1. H1 "Kontakt" + intro – Sidetopp – underside (type 2)
@@ -121,7 +122,7 @@ Ligger ikke i `main` lenger – se "Aktuelt-siden" og "Lansering" for mekanikken
 - **Avstand bilde→bildetekst i `.fagbilde-grid`:** `.fagbilde` har ingen `margin-bottom` (i motsetning til `.about-photo`, som har 0,4rem), så `.photo-credit`s negative `margin-top: -0.5rem` trakk bildeteksten inn over bildet. Lagt til en ny, avgrenset regel `.fagbilde + .photo-credit { margin-top: 0.4rem; }` som gir samme luft som på om-ofa.html. Gjelder kun bildetekster rett etter `.fagbilde`.
 
 ### 4. Tekstkort (navngitt `.card-grid`/`.card`-variant)
-- Brukes: om-ofa ("Hva gjør vi?"), for-laerebedrifter, for-laerlinger, aktuelt (tas med nå).
+- Brukes: om-ofa ("Hva gjør vi?"), for-laerebedrifter, for-laerlinger. (Ikke lenger aktuelt.html – den bruker Tekstseksjon per sak fra 2026-12-17.)
 - Endring: ingen markup-endring nødvendig. Gi varianten et offisielt navn i kodekommentar/dokumentasjon slik at den ikke blandes sammen med lenkekort eller personkort senere.
 - **Maks 3 kolonner (regel, se CLAUDE.md, 2026-11-27):** `.card-grid` brukte `grid-template-columns: repeat(auto-fit, minmax(220px, 1fr))`, som ga 4 kolonner på stor skjerm (≥ ca. 1150px) innenfor `--max-width` (1100px). Med et antall bokser som ikke er delelig med 4 (f.eks. 6, eller 5), ga dette en synlig ujevn siste rad med tomrom til høyre. Endret til `minmax(250px, 1fr)`, som gir maks 3 kolonner ved full `--max-width`. Gjelder alle boksgrupper på nettstedet (index.html, om-ofa.html, fagene-vare.html er ikke berørt – ingen card-grid der, for-laerebedrifter.html, for-laerlinger.html, kontakt.html). Løser ikke all ujevnhet (5 bokser blir fortsatt 3+2, ikke 100 % jevnt), men unngår 4+1/4+2-mønsteret og er konsekvent på tvers av sidene.
 
@@ -150,7 +151,7 @@ Ligger ikke i `main` lenger – se "Aktuelt-siden" og "Lansering" for mekanikken
 - Alle tre instansene bruker nå telefonnummeret som en klikkbar `tel:+4793490216`-lenke (internasjonalt format), ikke bare ren tekst.
 
 ### 10. Tekstseksjon (h2 + avsnitt/liste)
-- Brukes: personvern.html (alle avsnitt), fagene-vare.html (fagtekstene), for-laerebedrifter.html ("Andre muligheter", "Hva koster det?"), for-laerlinger.html ("Andre veier" m.fl.), avsluttende kryss-lenker på lærer-sidene, om-ofa.html (brødteksten om OFA, uten egen overskrift, "Styret", "Vi samarbeider med" og "Her finner du oss"), m.fl.
+- Brukes: personvern.html (alle avsnitt), fagene-vare.html (fagtekstene), for-laerebedrifter.html ("Andre muligheter", "Hva koster det?"), for-laerlinger.html ("Andre veier" m.fl.), avsluttende kryss-lenker på lærer-sidene, aktuelt.html (én seksjon per sak + «Følg oss», på branchen `aktuelt`), om-ofa.html (brødteksten om OFA, uten egen overskrift, "Styret", "Vi samarbeider med" og "Her finner du oss"), m.fl.
 - Endring: ingen strukturell endring – gi den et offisielt navn (Tekstseksjon) slik at den ikke forveksles med Sidetopp eller andre typer ved fremtidig arbeid.
 - **Kulepunktstil (gjennomført):** vanlige `<ul>`-lister inni `<main>` (tidligere kun stylet inni `.tidslinje`) bruker nå samme lille, terrakotta-fargede kulepunkt overalt – `main ul` i style.css. Gjelder bl.a. "Vi samarbeider med" (om-ofa.html), "Søk læreplass" (for-laerlinger.html) og "E-post og telefon" (personvern.html).
 - **Liste-semantikk for skjermlesere (gjennomført):** alle fire `<ul>`-elementene i `<main>` (om-ofa.html, for-laerlinger.html, for-laerebedrifter.html, personvern.html) har fått `role="list"`. Årsak: `list-style: none` er kjent for å fjerne liste-semantikken i VoiceOver/Safari (ikke i Chrome/NVDA/JAWS) med mindre rollen settes eksplisitt. Ikke testet med ekte VoiceOver, kun bekreftet via Chromiums eget tilgjengelighetstre. Gjelder foreløpig kun lister i `<main>` – `nav ul` og `.footer-col ul` har samme `list-style: none` og samme teoretiske risiko, men er bevisst holdt utenfor denne runden.
@@ -219,7 +220,7 @@ Ligger ikke i `main` lenger – se "Aktuelt-siden" og "Lansering" for mekanikken
 - **Ingen animasjon:** menyen vises og skjules med en gang. Da er det heller ingen bevegelse å slå av for dem som har valgt «Reduser bevegelse» (`prefers-reduced-motion`). Legges det til animasjon senere, skal den slås av der.
 - **Skript:** `js/meny.js` (lokalt, ingen eksterne skript). Lastes i `<head>` på alle sider, slik at klassen `js` settes på `<html>` før siden tegnes – det hindrer at hele menyen blinker fram før den lukkes. Uten skript vises menyen fullt ut som før, og knappen er skjult.
 - **Test før push:** mobil (375 og 320 px), nettbrett (768 px), PC (1280 px), 200 % zoom på PC (gir hamburgermeny, som er riktig), tastatur (Tab/Enter/Esc), uten skript, alle 8 sider med riktig aktiv side. Deretter på ekte telefoner (minst én iPhone og én Android) før begge godkjenner.
-- **Ved lansering av Aktuelt:** `aktuelt`-branchen har den gamle toppteksten. aktuelt.html må få knappen og skriptlinjen, og Aktuelt-lenken legges inn i menyen på alle sider (se «Aktuelt-siden»).
+- **Ved lansering av Aktuelt (forberedt 2026-12-17 på branchen `aktuelt`):** Aktuelt-lenken står mellom «For lærlinger» og «Kontakt» i menyen og i bunnteksten på alle sider, og aktuelt.html har knappen og skriptlinjen. Grensen for hamburgermenyen er hevet fra 820 px til **880 px** (`@media (max-width: 879px)`) på branchen. Målt 2026-12-17: menyen med Aktuelt er 659 px bred; ved 820 px ville det bare vært ca. 28 px ledig, ved 880 px er det ca. 88 px ledig (ca. 73 px med synlig rullefelt på 15 px). I `main` er grensen fortsatt 820 px til branchen flettes inn. Sitatoppsettet på om-ofa.html (`@media (min-width: 820px)`) er ikke en del av menyen og er ikke endret.
 
 ## Knapper og eksterne lenker (gjennomført, gjelder alle sider)
 
@@ -250,7 +251,7 @@ Ligger ikke i `main` lenger – se "Aktuelt-siden" og "Lansering" for mekanikken
 
 ## Plassholder- og SJEKK-konvensjon (gjelder alle sider)
 
-- All plassholdertekst skal skrives `[Plassholder: ...]`. Aktuelt.html sin avvikende notasjon ("[Overskrift på nyhet]", "[Kort tekst om nyheten. Dato kommer her.]") rettes til samme format.
+- All plassholdertekst skal skrives `[Plassholder: ...]`. Aktuelt.html sin avvikende notasjon ("[Overskrift på nyhet]", "[Kort tekst om nyheten. Dato kommer her.]") er rettet til samme format da siden ble bygget på nytt 2026-12-17.
 - `<!-- SJEKK -->` skal merkes på alt faktainnhold, ikke bare lønn/frister/kostnader på lærer-sidene. Nye markeringer trengs på:
   - Telefonnumre og organisasjonsnummer i personvern.html ("Behandlingsansvarlig")
   - Telefonnumre i kontakt.html (personkort + ny kontaktboks)
@@ -282,13 +283,13 @@ Full gjennomgang av alle farge-/bakgrunnskombinasjoner i style.css (regnet ut WC
 - Vanlig lenkefarge (`--accent-dark`) på normal sidebakgrunn (`--bg`): 4,87:1 – består, men med relativt liten margin. Ikke endret, siden den allerede er over kravet og brukes svært mange steder; nevnes her slik at fremtidige mørkere bakgrunner bak lenketekst sjekkes på samme måte som punkt 3 og 4 over.
 - All brødtekst, overskrifter, `--muted-text` på vanlig bakgrunn (5,38:1), navigasjon, tabelltekst, footer-tekst/-lenker og korttekst – alt dette var allerede godt over kravet.
 
-## Aktuelt-siden (samlet, gjennomført – flyttet til egen branch)
+## Aktuelt-siden (samlet – på egen branch, nytt oppsett 2026-12-17)
 
 - aktuelt.html er tatt ut av `main` (`git rm`) og ligger nå kun på en egen branch kalt `aktuelt`, opprettet fra `main` før filen ble fjernet. Menylenkene (header-nav og footer-sidelenker) til Aktuelt er fjernet på alle 7 gjenværende sider.
 - **Hvorfor en branch, ikke bare fjerning:** siden GitHub Pages bygger hele `main` ved push, er dette den eneste måten å garantere at siden ikke er nåbar på sin direkte URL før den skal være det – å bare fjerne menylenkene er ikke nok (se "Lansering" under).
-- **Ved lansering:** når lanseringsbetingelsen er oppfylt (minst to ekte, publiserte saker – skrives inn på `aktuelt`-branchen når innholdet er klart, uavhengig av når selve lanseringen skjer), flettes `aktuelt`-branchen inn i `main` igjen, og menylenkene legges tilbake på alle 8 sider, i samme push.
-- Strukturen i seg selv er uendret og klar til å ta imot innholdet når den tid kommer (se "Sider" → aktuelt.html).
-- **Merknad – konflikt med ny regel:** Aktuelt.html sin plassholdertekst på `aktuelt`-branchen ("her kan vi senere vise innhold fra Instagram-kontoen til OFA") er i strid med den nye regelen om at sosiale medier kun skal lenkes til, aldri innebygges. Formuleringen må rettes (f.eks. til en ren lenke til OFAs Instagram) når innholdet skrives, før branchen flettes inn.
+- **Ved lansering:** når lanseringsbetingelsen er oppfylt (**minst én ekte sak**, endret fra to saker 2026-12-17 – saken skrives inn på `aktuelt`-branchen når innholdet er klart, uavhengig av når selve lanseringen skjer), flettes `aktuelt`-branchen inn i `main`. Menylenkene og den nye menygrensen ligger allerede klar på branchen, så alt publiseres i samme push.
+- **Branchen bygget på nytt 2026-12-17:** `aktuelt` er oppdatert fra `main` (den hadde ingen egne endringer), og aktuelt.html er laget på nytt med dagens topp, bunntekst, logoer og menyknapp, og med nytt oppsett (se "Sider" → aktuelt.html). Den gamle Instagram-plassholderen er erstattet av «Følg oss» med vanlige lenker, så konflikten med regelen om sosiale medier er løst.
+- **Før fletting:** endres stilarket, skriptene eller menyen i `main` mens saken skrives, må `main` flettes inn i `aktuelt` først (og `?v=`-merket settes til dagens dato), slik at branchen ikke tar med seg gamle versjoner.
 
 ## Lansering – noindex og publiseringsmekanikk
 
@@ -352,5 +353,5 @@ OFA kan på sikt bli opplæringskontor også for hudterapifaget. Ikke besluttet,
 7. Plassholder/SJEKK-opprydding (aktuelt.html, personvern.html, kontakt.html, footer).
 8. Teknisk rydding (dødt CSS – gjennomført 2026-12-14; skriftvekt i tidslinje, navn på `.fag-section`).
 9. WebP-konvertering – gjennomført 2026-12-14.
-10. Rett før lansering: sjekk om `aktuelt`-branchen har minst to ekte saker. Hvis ja: flett branchen inn i `main` og legg menylenkene tilbake på alle 8 sider, i samme push. Hvis nei: la branchen stå urørt og ikke flett den inn ennå.
+10. Rett før lansering: sjekk om `aktuelt`-branchen har minst én ekte sak (endret fra to 2026-12-17). Hvis ja: flett branchen inn i `main` (menylenkene og ny menygrense ligger klar på branchen, så alt kommer med i samme push). Hvis nei: la branchen stå urørt og ikke flett den inn ennå.
 11. Ved selve lanseringen: fjern `noindex`-taggen fra alle 8 sider og oppdater `robots.txt`, samtidig som punkt 10 sjekkes – de to bør gjøres i samme push.
