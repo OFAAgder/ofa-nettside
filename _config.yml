@@ -1,0 +1,9 @@
+# Interne dokumenter (.md) skal ikke publiseres på nettsiden (GitHub Pages).
+# Se BYGGEPLAN.md «Interne dokumenter publiseres ikke».
+exclude:
+  - "*.md"
+  - BYGGEPLAN.md
+  - CLAUDE.md
+  - LANSERING.md
+  - DNS-OPPSETT.md
+  - SAMARBEIDSRUTINE.md
