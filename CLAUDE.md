@@ -1,6 +1,7 @@
 # OFA-nettside – prosjektregler
 
 - Lageret er offentlig. Aldri commit originalbilder, personlige e-postadresser, private telefonnumre, interne notater eller andre personopplysninger som ikke skal vises på nettsiden. Spør hvis du er i tvil.
+- Interne dokumenter skal være `.md`-filer. De holdes utenfor den publiserte nettsiden med `_config.yml` (se BYGGEPLAN.md «Interne dokumenter publiseres ikke»), men kan fortsatt leses av alle på github.com.
 - Svar alltid på norsk bokmål, også i korte kommentarer.
 
 ## Arbeidsregler

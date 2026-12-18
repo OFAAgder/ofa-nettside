@@ -1,4 +1,4 @@
-// Hamburgermeny på mobil (under 820 px, se BYGGEPLAN.md «Toppmeny»).
+// Hamburgermeny på mobil (under 880 px, se BYGGEPLAN.md «Toppmeny»).
 // Lastes i <head>, slik at klassen "js" settes på <html> før siden tegnes.
 // Da skjuler stilarket menyen fra start, og den blinker ikke fram.
 // Uten skript vises menyen fullt ut som før, og knappen er skjult.
