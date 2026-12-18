@@ -18,20 +18,18 @@ Dette er oppgavene som må gjøres idet nettsiden lanseres for alvor (blir synli
 
 **Hindrer ikke lansering:** Aktuelt, flere sitater og oppdatering av teksten om Tonje. Disse kan gjøres før eller etter lansering.
 
-- [ ] **Steg 3 – først når siden ligger på det endelige domenet:** fjern `noindex, nofollow` fra alle sider unntatt 404, slik at nettstedet blir synlig i søkemotorer.
-  - Gjelder de 7 innholdssidene (index.html, om-ofa.html, fagene-vare.html, for-laerebedrifter.html, for-laerlinger.html, kontakt.html, personvern.html) – og aktuelt.html når den er flettet inn igjen, se under.
-  - **Unntak:** `404.html` skal beholde `noindex, nofollow` for alltid. Det er vanlig praksis for feilsider, og hindrer at feilsiden selv dukker opp som treff i søk.
-- [ ] **Steg 3:** oppdater eller fjern `robots.txt` (ligger i prosjektroten og disallower i dag alt med `Disallow: /`).
-- [ ] **Steg 3, samme push:** flett branchen `deling` inn i `main` (beskrivelse og felt for forhåndsvisning på alle sider, og delingsbildet `images/deling/deling-2026.jpg`). Er Aktuelt flettet inn, skal aktuelt.html få de samme feltene i samme push. Se BYGGEPLAN.md «Forhåndsvisning ved deling».
-- [ ] **Felt for forhåndsvisning på aktuelt.html (eget punkt, notert 2026-12-17).** Claude legger dem inn når både `aktuelt` og `deling` er flettet inn i `main`, med tekst fra tabellen i BYGGEPLAN.md «Forhåndsvisning ved deling» (og:title «Aktuelt», beskrivelse «Nyheter og oppdateringer fra OFA.», `og:url` `https://ofagder.no/aktuelt.html`, samme delingsbilde). Anne Lene eller Tonje sjekker at punktet er gjort før push.
-  - **Publiseres Aktuelt før domenet er klart:** feltene legges inn i lanseringspushen (steg 3), sammen med fjerningen av `noindex` og flettingen av `deling`.
-  - **Publiseres Aktuelt etter lansering:** feltene legges inn i samme push som `aktuelt` flettes inn.
-- [ ] **Steg 3, etter push:** test forhåndsvisningen med Facebook Sharing Debugger (developers.facebook.com/tools/debug, krever Facebook-innlogging) for minst forsiden, Om OFA og For lærlinger. Trykk «Scrape Again» hvis Facebook viser en gammel versjon. Sjekk også en delt lenke i Messenger eller WhatsApp.
+- [x] **Steg 3 – gjennomført 2026-12-18:** fjernet `noindex, nofollow` fra alle 8 innholdssider (index.html, om-ofa.html, fagene-vare.html, for-laerebedrifter.html, for-laerlinger.html, kontakt.html, personvern.html, aktuelt.html), slik at nettstedet blir synlig i søkemotorer.
+  - **Unntak:** `404.html` beholder `noindex, nofollow` for alltid. Det er vanlig praksis for feilsider, og hindrer at feilsiden selv dukker opp som treff i søk.
+- [x] **Steg 3 – gjennomført 2026-12-18:** `robots.txt` tillater nå alt (`Allow: /`) og henviser til ny `sitemap.xml`.
+- [x] **Steg 3, samme push – gjennomført 2026-12-18:** flettet branchen `deling` inn i `main` (beskrivelse og felt for forhåndsvisning på alle sider, og delingsbildet `images/deling/deling-2026.jpg`). aktuelt.html fikk de samme feltene i samme push, se under.
+- [x] **Felt for forhåndsvisning på aktuelt.html – gjennomført 2026-12-18.** og:title «Aktuelt», beskrivelse «Nyheter og oppdateringer fra OFA.», `og:url` `https://ofagder.no/aktuelt.html`, samme delingsbilde.
+- [x] **`sitemap.xml` – lagt til 2026-12-18 (bestilt av Anne Lene).** Egen fil i prosjektroten med de 8 innholdssidene (ikke 404). `robots.txt` henviser til den.
+- [ ] **Steg 3, etter push:** test forhåndsvisningen med Facebook Sharing Debugger (developers.facebook.com/tools/debug, krever Facebook-innlogging) for minst forsiden, Om OFA og For lærlinger. Trykk «Scrape Again» hvis Facebook viser en gammel versjon. Sjekk også en delt lenke i Messenger eller WhatsApp. **Gjøres av Anne Lene selv.**
 - [ ] **Etter lansering: registrer `ofagder.no` i Google Search Console** (search.google.com/search-console). Da kan dere se om Google har funnet sidene, hvilke søk som gir treff, og få varsel om feil.
   - **Anbefalt verifisering: «Domene»-egenskap med en TXT-oppføring hos domene.no.** Den dekker alle varianter av adressen på én gang (http, https og www), og krever ingen endring i nettsiden: ingen kode fra Google i sidene og ingen ekstra fil i det offentlige lageret. TXT-oppføringen skal stå permanent, på samme måte som GitHub-oppføringen. Ikke slett den eller GitHub-oppføringen.
   - Bruk en Google-konto som tilhører OFA, ikke en privat konto, slik at begge kan få tilgang.
   - Search Console legger ikke inn sporing på nettsiden, så personvernsiden trenger ikke endres.
-  - Nettsiden har ingen `sitemap.xml`. Google finner sidene likevel via lenkene, så det trengs ikke nå.
+  - `sitemap.xml` er lagt til 2026-12-18 og kan sendes inn i Search Console, i tillegg til at Google finner sidene via lenkene.
 - [x] **Den gamle adressen frisor-agder.no – besluttet 2026-12-17: valg B foreløpig. Hindrer ikke lansering.** Domenet og e-posten forblir som i dag. Videresending vurderes etter lansering.
   - **I dag:** domenet har ingen nettside. Adressen peker til en server som ikke svarer, så besøkende får en feilmelding. Domenet brukes til e-post (`post@frisor-agder.no` via Microsoft 365), og DNS styres et annet sted enn domene.no.
   - **Viktig:** domenet må beholdes og fornyes så lenge e-posten bruker det, og e-postoppføringene (MX) må ikke røres.
@@ -45,12 +43,8 @@ Dette er oppgavene som må gjøres idet nettsiden lanseres for alvor (blir synli
   - [ ] Word-malen (brevmalen)
   - [ ] Google-bedriftsprofil, hvis OFA har en
   - Andre steder å vurdere: Enhetsregisteret (hjemmeside-feltet) <!-- SJEKK -->, profilen i Fagbrev.io, Agder fylkeskommunes oversikt over opplæringskontor, oppføringer i 1881/Gule sider, brosjyrer og presentasjoner.
-- [ ] **Hindrer ikke lansering.** Sjekk `aktuelt`-branchen: er lanseringsbetingelsen oppfylt (**minst én ekte sak**, endret fra to saker 2026-12-17)?
-  - **Forberedt 2026-12-17 på branchen:** nytt oppsett (én seksjon per sak, nyeste øverst, valgfritt bilde i tekstbredde, «Følg oss» med vanlige lenker), Aktuelt i menyen og bunnteksten på alle sider, og menygrensen hevet fra 820 til 880 px. Se BYGGEPLAN.md «Aktuelt-siden» og «Toppmeny».
-  - **Første sak lagt inn 2026-12-17:** fotokonkurransen «Under havet», med bilde, alt-tekst og bildetekst. Gjenstår: sett inn publiseringsdatoen (i dag plassholder).
-  - **Andre sak lagt inn 2026-12-17:** «God jul fra OFA», med bilde, alt-tekst og bildetekst, øverst på siden. Gjenstår: publiseringsdato. Rekkefølgen (nyeste øverst) må sjekkes når datoene er bestemt.
-  - Hvis ja: flett `aktuelt`-branchen inn i `main`. Test menyen på nytt i et ekte vindu med synlig rullefelt, på alle sider, før push. Begge (Anne Lene og Tonje) må godkjenne, siden det er en ny side.
-  - Hvis nei: la aktuelt.html bli liggende på egen branch, og vent til neste lanseringsvurdering.
+- [x] **Aktuelt publisert 2026-12-18, godkjent av Anne Lene og Tonje.** `aktuelt`-branchen flettet inn i `main` og pushet: nytt oppsett (én seksjon per sak, nyeste øverst, valgfritt bilde i tekstbredde, «Følg oss» med vanlige lenker), Aktuelt i menyen og bunnteksten på alle sider, og menygrensen hevet fra 820 til 880 px (verifisert i ekte vindu, 879/880 px). Se BYGGEPLAN.md «Aktuelt-siden» og «Toppmeny».
+  - Fotokonkurransen «Under havet» og «God jul fra OFA» har begge fått publiseringsdato 18. desember 2026 (julehilsenen ligger øverst inntil den erstattes med en ny sak etter jul).
 - [x] Gå gjennom alle `<!-- SJEKK -->`-markeringer i kodebasen og bekreft at informasjonen stemmer (telefon, org.nr., priser, frister, prosesser), eller rett den. Fjern markeringen når innholdet er bekreftet.
   - **Gjennomført 2026-12-14, bekreftet av Anne Lene:** alle fire merkene er fjernet.
     - Læretid «2 år i lærebedrift» (stegmodellen på fagene-vare.html og for-laerlinger.html) stemmer for begge fagene. Innledningen sier nå «Opplæringen følger vanligvis 2+2-modellen».
